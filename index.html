@@ -1,0 +1,129 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Word Quest · 勇士的秘寶冒險</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:16px;max-width:960px;background:#101e2b;color:#eff7f5;font:16px/1.6 system-ui,sans-serif}h1,h2,h3,p{margin:8px 0}h1{letter-spacing:2px;font-size:clamp(21px,4vw,31px)}b,h1,summary,strong{color:#ffda84}small,footer{color:#b2cbd0}nav,.row,form{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}nav{flex-wrap:nowrap;overflow:auto}button,input,select{font:inherit;color:inherit;background:#2c485a;border:0;border-radius:10px;padding:10px 13px;min-height:44px;cursor:pointer;white-space:nowrap}button:hover{filter:brightness(1.15)}button.on,form button{background:#ffda82;color:#202733;font-weight:bold}article,details{background:#1b3243;border:1px solid #344e60;border-radius:16px;margin:10px 0;padding:16px}summary{cursor:pointer}input{background:#10202d;min-width:0;flex:1;border:1px solid #73b7b2;cursor:text}form{flex-wrap:nowrap}#scene{height:clamp(170px,26vw,260px);position:relative;border-radius:16px;background:linear-gradient(var(--sky),#ffeac3);overflow:hidden;isolation:isolate}svg{position:absolute;width:100%;height:100%;inset:0;z-index:-1}#knight,#rock,#loot{position:absolute;bottom:14%;width:10%;height:30%;left:26%;z-index:1}#rock{left:45%;width:12%}#loot{left:81%;font-size:clamp(30px,6vw,57px);height:auto}#knight{height:36%;width:13%;top:auto;inset-inline-start:26%}#rock{top:auto}#scene.win #knight{animation:leap .72s both}#scene.win #rock{animation:fall .35s .35s forwards}@keyframes leap{0%{transform:translate(0)}50%{transform:translate(130%,-112%) rotate(10deg)}100%{transform:translate(270%)}}@keyframes fall{to{transform:translateY(130%) rotate(80deg);opacity:0}}#zone{position:absolute;top:10px;left:10px;background:#102536cc;border-radius:8px;padding:5px 12px;font-size:14px}#bars{display:flex;gap:4px;margin:12px 0}i{flex:1;height:8px;background:#344f60;border-radius:6px}i:nth-child(5n){margin-right:5px}i.ok{background:#77dfb8}i.now{background:#ffcf68}#dash{justify-content:space-between}#dash span{font-size:14px}#msg,#mask,#turn{color:#8ae7ca}#mask{letter-spacing:3px;overflow-wrap:anywhere}#prompt{font-size:clamp(20px,4vw,27px)}label{display:block;padding:12px 0;border-bottom:1px solid #426173}input[type=checkbox]{min-height:0;width:20px;height:20px;accent-color:#7bddc2}label:has(:checked){color:#77dfb8}footer{text-align:center;font-size:13px}section[hidden], [hidden]{display:none!important}#talk article:nth-child(even){background:#20433f;margin-left:5%}#talk article:nth-child(odd){margin-right:5%}.blind .en,.nozh .zh,.blind .jp,.nokana .kana{display:none}#book button,#talk button,#japan button{float:right;margin-left:6px}#book article,#talk article,#japan article{display:flow-root}#book details{border:0;margin:0;padding:4px}button:disabled{opacity:.6}@media(max-width:550px){body{padding:10px}button,select{font-size:14px;padding:9px}article{padding:12px}#dash span{font-size:12px}nav{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}nav button{padding:6px 3px}}
+</style>
+<h1>⚔ WORD QUEST <small style="font-size:13px">勇士的秘寶冒險</small></h1>
+<nav id="tabs"></nav>
+<section>
+<div class="row"><select id="team" aria-label="人數" onchange="fresh()"><option value="2">雙人合作</option><option value="1">單人冒險</option></select><select id="level" aria-label="題型" onchange="draw()"><option>中文拼字</option><option>例句填空</option><option>聽音拼字</option></select><button onclick="fresh()">重新開始</button></div>
+<div class="row" id="dash"></div>
+<div id="scene">
+<svg viewBox="0 0 840 250" preserveAspectRatio="xMidYMid slice"><circle cx="568" cy="76" r="41" fill="#fff4be"/><path fill="#fff9" d="M233 80h114v-9h-27V60h-16V48h-38v11h-19v11h-14zM470 38h75V27h-12v-9h-42v10h-21z"/>
+<path fill="#627f9b" d="M0 199L124 61l98 77L345 44l140 122L652 52l188 156Z"/><path fill="#fff3dd" d="M283 91l62-47 58 51-44-18-14 14-18-18zM600 87l52-35 54 45-51-18-15 11-11-10z"/>
+<path fill="var(--hill)" d="M0 137Q150 83 320 173T610 141T840 137V220H0Z"/>
+<g id="woods"></g>
+<g transform="translate(560 96)"><path fill="#a2a1a8" d="M0 120V31h23v30h29V12h28v45h27V31h23v89Z"/><path fill="#e06a4f" d="M-5 31L12 2l16 29zM46 12l20-37 20 37zM102 31l17-29 17 29Z"/><path stroke="#493c55" stroke-width="7" d="M12 42v14m54-30v16m52 0v14M66-21v-26"/><path fill="#ffce55" d="M69-47l24 8-24 9Z"/><path fill="#433951" d="M52 120V91a14 14 0 0 1 28 0v29Z"/></g>
+<path fill="#744a36" d="M0 213h840v37H0z"/><path stroke="#ac7549" stroke-width="8" stroke-dasharray="17 11" d="M0 232h840"/><path stroke="var(--grass)" stroke-width="10" d="M0 216h840"/></svg>
+<svg id="knight" viewBox="0 0 44 60"><path fill="#be3945" d="M15 27L0 52l22-4zM16 13V2h15v6h-9v6Z"/><path fill="#1a3146" d="M9 12h22v18h-3v22h4v6H21v-9h-4v9H6v-6h5V30H9z"/><path fill="#d3e7ec" d="M11 14h18v6H17v5h12v4H11zM35 36V14l3-5 3 5v22Z"/><path fill="#5aa2ba" d="M12 31h14v13H12z"/><path fill="#ffce58" d="M2 32h16v13l-8 6-8-6zM31 35h13v3h-5v6h-3v-6h-5zM24 21h3v3h-3z"/><path fill="#c94c42" d="M5 35h10v8l-5 4-5-4z"/></svg>
+<svg id="rock" viewBox="0 0 60 52"><path fill="#455369" stroke="#303e50" stroke-width="3" d="M4 48L2 28 15 8 34 3 51 14 58 34 52 48Z"/><path fill="#94aabc" d="M4 28L16 9 34 5 49 15 24 17Z"/><text x="22" y="40" fill="#ffe091" font-size="25" font-weight="bold">?</text></svg><div id="loot">🔒</div><b id="zone"></b></div>
+<div id="bars"></div><article id="play"><div id="turn"></div><h2 id="prompt"></h2><div id="mask"></div>
+<form id="form"><input id="ans" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="輸入英文單字" aria-label="英文答案"><button id="go">越過巨石</button></form>
+<div class="row"><button onclick="say(key())">🔊 發音</button><button onclick="help(0)">💡 提示</button><button onclick="help(1)">看答案</button></div><div id="msg" role="status"></div><div id="example"></div></article><article id="end" hidden></article>
+<details><summary>冒險規則與雙人玩法</summary>同一台裝置輪流拼字，搭檔用該字造句。首次獨立答對得 10 枚金幣，每連對 3 題加 5 枚。拼錯、用提示或看答案後答對得 5 枚，並收進錯題。聽發音不扣分。錯題遠征中獨立答對即可移除。切換人數會重新開始。</details>
+</section>
+<section hidden><h2>旅行單字圖鑑</h2><div class="row"><button onclick="book(false)">全部 20 字</button><button onclick="book(true)">★ 待複習</button><button onclick="review()">錯題遠征</button></div><div id="book"></div></section>
+<section hidden><h2>Grand Harbor Hotel · 飯店入住</h2><div class="row"><button onclick="allTalk()">▶ 全文</button><button onclick="stopTalk()">停止</button><select id="rate" aria-label="語速"><option>0.8</option><option selected>1</option><option>1.15</option></select><button onclick="$('talk').classList.toggle('blind')">切換英文</button><button onclick="$('talk').classList.toggle('nozh')">切換中文</button></div><div id="talk" class="nozh"></div><h2>聽力理解</h2><div id="quiz"></div><article>輪流扮演房客與櫃檯。班機延誤但飯店客滿，請協商延後退房或寄放行李，並詢問附近的道地美食。<p><button onclick="timer()">開始三分鐘挑戰</button> <b id="clock">03:00</b></p></article></section>
+<section hidden><h2>ホテルでチェックイン</h2><button onclick="$('japan').classList.toggle('blind')">切換日文</button> <button onclick="$('japan').classList.toggle('nokana')">切換讀音</button><div id="japan"></div></section>
+<section hidden><h2>每週學習計畫 · 21:00–21:40</h2><article id="week"></article><button onclick="s.days=[];schedule()">新的一週</button><article id="dates"></article><article>本月主題依序為國際旅行、美食購物、自由行交通與文化交流。本版收錄第一課的旅行單字和入住會話。</article></section>
+<footer id="foot">進度儲存在此瀏覽器 · 發音依裝置語音支援而定</footer>
+<script>
+const $=id=>document.getElementById(id),rows=t=>t.split('\n').map(x=>x.split('|'))
+const W=rows(`itinerary|n. 行程表|We reviewed our itinerary before heading to the airport.|我們在前往機場前再次確認了行程表。
+complimentary|adj. 免費贈送的|The hotel offers complimentary breakfast to all guests.|這間飯店為所有房客提供免費早餐。
+accommodate|v. 容納、配合需求|The restaurant can easily accommodate a group of ten.|這間餐廳可以輕鬆容納十人團體。
+layover|n. 轉機停留|We have a three-hour layover in Tokyo before flying to Osaka.|飛往大阪前，我們會在東京轉機停留三小時。
+reimburse|v. 報銷、償還|The company will reimburse you for your travel expenses.|公司會為你報銷差旅費。
+authentic|adj. 道地的、真實的|I want to try some authentic local ramen while I'm here.|我想在這裡嚐嚐道地的拉麵。
+navigate|v. 導航、找出路、應對|It's easy to navigate the subway system with this app.|用這個應用程式搭地鐵找路很方便。
+spontaneous|adj. 即興的、自發的|We took a spontaneous weekend trip to the mountains.|我們臨時起意去山上度了個週末。
+amenity|n. 便利設施|This resort features great amenities, including a spa and a rooftop pool.|度假村設施很棒，包括水療中心和頂樓泳池。
+flexible|adj. 有彈性的、靈活的|My travel dates are flexible, so I can fly on whichever day is cheaper.|旅行日期有彈性，哪天機票便宜就哪天飛。
+departure|n. 出發、離境|Please arrive at the gate at least 30 minutes before departure.|請至少在出發前 30 分鐘抵達登機門。
+currency|n. 貨幣|You can exchange your currency at the booth near the exit.|可以在出口附近的櫃檯兌換貨幣。
+recommend|v. 推薦、建議|Could you recommend a good seafood restaurant nearby?|可以推薦附近不錯的海鮮餐廳嗎？
+reservation|n. 預約、訂位、訂房|I made a reservation under the name Chen for two nights.|我用 Chen 這個名字訂了兩晚。
+souvenir|n. 紀念品|She bought a handmade mug as a souvenir from Kyoto.|她在京都買了一個手工馬克杯作為紀念品。
+delayed|adj. 延誤的、延遲的|Our flight was delayed by two hours due to heavy fog.|因為濃霧，航班延誤了兩個小時。
+explore|v. 探索|We spent the whole afternoon exploring the old town on foot.|我們花了整個下午徒步探索老城區。
+essential|adj. 必要的、不可或缺的|A universal power adapter is essential for international travel.|萬用轉接頭是出國旅遊的必備品。
+scenic|adj. 風景優美的|We chose the scenic train route along the coast.|我們選擇了沿海的景觀火車路線。
+upgrade|v./n. 升等、升級|They offered us a free room upgrade to an ocean-view suite.|他們免費幫我們將房間升等為海景套房。`)
+const D=rows(`Good evening, welcome to the Grand Harbor Hotel. How can I help you?|晚安，歡迎來到格蘭港灣飯店。有什麼需要協助的嗎？
+Hi, I have a reservation under the name Lin for three nights.|你好，我用 Lin 訂了三晚。
+Let me check that for you. Yes, I see it here—a deluxe king room. May I see your passport and a credit card for incidentals, please?|我查到了，豪華加大雙人床房。請出示護照和用於雜費預授權的信用卡。
+Sure, here you go. By the way, would it be possible to get a late check-out or store my luggage on Sunday? My flight doesn't leave until late afternoon.|好的，星期天可以延後退房或寄放行李嗎？我的班機要到傍晚前才起飛。
+Of course! You can leave your bags at the concierge desk for free. Also, since it's a quiet weekend, we're happy to offer you a complimentary upgrade to a room on a higher floor with a scenic harbor view.|您可以在禮賓部免費寄放行李。週末住房較少，我們很樂意免費為您升等到高樓層的港景房。
+That's wonderful, thank you so much! Could you also recommend a good spot nearby for authentic local food tonight?|太棒了！今晚附近有什麼推薦的道地美食嗎？
+Definitely. Just two blocks east, there's a night market with amazing street food. I'll mark it on a map for you—it's very easy to navigate.|往東走兩個街區有夜市，小吃很棒。我幫您標在地圖上，很容易找。
+Perfect, I appreciate the help!|太好了，謝謝你的幫忙！`)
+const J=rows(`予約|よやく|預約
+宿泊|しゅくはく|住宿
+部屋|へや|房間
+朝食|ちょうしょく|早餐
+夕食|ゆうしょく|晚餐
+荷物|にもつ|行李
+無料|むりょう|免費
+有料|ゆうりょう|付費
+料金|りょうきん|費用
+空室|くうしつ|空房
+連泊|れんぱく|連續住宿
+景色|けしき|景色
+出発|しゅっぱつ|出發
+延長|えんちょう|延長
+預ける|あずける|寄放
+いらっしゃいませ。ご予約はございますか。|櫃檯|您好，請問有預約嗎？
+はい、リンの名前で三泊予約しています。|房客|有，我用 Lin 的名字訂了三晚。
+パスポートを拝見してもよろしいでしょうか。|櫃檯|可以看一下您的護照嗎？
+はい、どうぞ。朝食は料金に含まれていますか。|房客|好的，請。房價包含早餐嗎？
+はい、含まれております。|櫃檯|是的，有包含早餐。
+チェックアウトの後、荷物を預かっていただけますか。|房客|退房後可以幫我寄放行李嗎？
+はい、無料でお預かりいたします。|櫃檯|可以，我們會免費為您保管。
+ありがとうございます。近くにおすすめのお店はありますか。|房客|謝謝，附近有推薦的店嗎？`)
+let s,seq=0,filter=false,interval
+try{s=JSON.parse(localStorage.wordquest26)}catch{}
+function save(){try{localStorage.wordquest26=JSON.stringify(s)}catch{$('foot').textContent='目前瀏覽器無法保留進度'}}
+function fresh(list=W.map((_,i)=>i),rev=false){s={days:s?.days||[],start:s?.start||Date.now(),stars:s?.stars||[],list,rev,i:0,team:+$('team').value,points:[0,0],first:0,combo:0,h:0,miss:false,won:false};draw()}
+function tab(n){stopTalk();document.querySelectorAll('section').forEach((v,i)=>v.hidden=n!==i);Array.from($('tabs').children).forEach((v,i)=>v.classList.toggle('on',n===i));if(n===1)book(false)}
+$('tabs').innerHTML=['闖關','圖鑑','英語','日文','排程'].map((a,i)=>'<button onclick="tab('+i+')">'+a+'</button>').join('')
+const idx=()=>s.list[s.i],key=()=>($('level').selectedIndex===1&&({8:'amenities',16:'exploring'})[idx()])||W[idx()][0]
+function draw(){
+s.level=$('level').selectedIndex;save()
+let n=s.i+Number(s.won),total=s.list.length,done=s.i===total,z=Math.min(3,Math.floor(s.i/5)),pts=s.points.join(' ／ '),sc=$('scene')
+sc.style.cssText=['--sky:#68c5cc;--hill:#33796f;--grass:#a1d974','--sky:#8e9fca;--hill:#4c698c;--grass:#a8d8df','--sky:#b34c56;--hill:#813e42;--grass:#ff9b51','--sky:#7168af;--hill:#63567b;--grass:#fbd175'][z]
+$('woods').innerHTML=Array.from({length:16},(_,i)=>'<path transform="translate('+i*52+' 214) scale('+(0.45+(i*3%7)/10)+')" fill="var(--hill)" stroke="#10203033" stroke-width="4" d="M-30 0L-10-35H-25L0-97 24-35H10L30 0Z"/>').join('')
+$('zone').textContent=done?'秘寶入手':(s.rev?'錯題遠征 · ':'')+['01 晨曦森林','02 迷霧山谷','03 熔岩峽谷','04 黃金城堡'][z]
+$('loot').textContent=done?'💎':s.i===total-1?'🎁':'🪙'
+sc.classList.toggle('win',s.won||done)
+$('dash').innerHTML=['🪨 '+n+'/'+total,'🪙 '+(s.points[0]+s.points[1]),'🔥 '+s.combo+' 連擊','首答 '+(n?Math.round(100*s.first/n)+'%':'—')].map(t=>'<span>'+t+'</span>').join('')
+$('bars').innerHTML=s.list.map((_,i)=>'<i class="'+(i<n?'ok':i===n?'now':'')+'"></i>').join('')
+$('play').hidden=done;$('end').hidden=!done
+if(done){$('end').innerHTML='<h2>🏆 寶箱開啟！</h2>首次答對 '+s.first+' / '+total+' 題。'+(s.team===2?'勇士 A ／ B 金幣 '+pts:'')+'<p>每人挑五個單字，說一段旅行故事。</p><button onclick="fresh(randomize(W.map((_,i)=>i)))">隨機再玩</button> <button onclick="review()">複習 '+s.stars.length+' 字</button> <button onclick="tab(2)">飯店會話</button>';return}
+let w=W[idx()],a=key()
+$('turn').textContent=(s.team===2?'勇士 '+(s.i%2?'B':'A')+'　🪙 A ／ B　'+pts:'單人冒險')+'　·　第 '+(s.i+1)+' 題'
+$('prompt').textContent=[w[1],w[2].replace(a,'________'),'按「發音」後拼出單字'][s.level]
+$('mask').textContent=s.won?a:a.slice(0,s.h)+'_'.repeat(Math.max(0,a.length-s.h))+' ('+a.length+')'
+$('ans').value=s.won?a:'';$('ans').disabled=s.won;$('go').textContent=s.won?(n===total?'開啟寶箱':'下一題 →'):'越過巨石'
+$('msg').textContent=s.won?'答對了！換搭檔造句。':s.level===1?'請依句意填入正確字形。':'拼出單字，讓勇士跳過石頭。'
+$('example').innerHTML=s.won?'<b>'+w[0]+' · '+w[1]+'</b><p>'+w[2]+'</p>'+w[3]+' <button onclick="say(W[idx()][2])">🔊 跟讀</button>':''
+}
+function miss(){s.miss=true;s.combo=0;if(!s.stars.includes(idx()))s.stars.push(idx());draw()}
+function help(full){if(s.won)return;s.h=full?key().length:Math.min(s.h+1,key().length);miss();$('ans').focus()}
+$('form').onsubmit=e=>{e.preventDefault();if(s.won){s.i++;s.h=0;s.won=s.miss=false;draw();if(idx()!=null)$('ans').focus();return}
+let v=$('ans').value.trim().toLowerCase();if(!v)return
+if(v!==key()){miss();$('msg').textContent='再檢查一次拼字，已加入複習。';$('ans').value=v;$('ans').select();return}
+if(!s.miss){s.first++;s.combo++;if(s.rev)s.stars=s.stars.filter(i=>i!==idx())}
+let p=s.miss?5:s.combo%3?10:15;s.points[s.i%s.team]+=p;s.won=true;draw();$('msg').textContent+=' ＋'+p+' 金幣';$('go').focus()}
+function randomize(a){return [...a].sort(()=>Math.random()-.5)}
+function review(){if(!s.stars.length){tab(1);book(true);return}fresh(randomize(s.stars),true);tab(0)}
+function star(i){s.stars=s.stars.includes(i)?s.stars.filter(j=>j!==i):[...s.stars,i];save();book(filter);draw()}
+function book(f){filter=f;$('book').innerHTML=W.map(([w,m,e,t],i)=>f&&!s.stars.includes(i)?'':'<article><button onclick="star('+i+')">'+(s.stars.includes(i)?'★':'☆')+'</button><button onclick="say(W['+i+'][0])">🔊</button><b>'+w+'</b><details><summary>意思與例句</summary>'+m+'<p>'+e+'</p>'+t+' <button onclick="say(W['+i+'][2])">跟讀</button></details></article>').join('')||'目前沒有錯題，可按 ☆ 加入單字。'}
+function stopTalk(){seq++;window.speechSynthesis?.cancel()}
+function say(t,lang='en-US',next=null){if(!next)stopTalk();if(!window.speechSynthesis)return alert('此瀏覽器不支援語音');let u=new SpeechSynthesisUtterance(t);u.lang=lang;u.rate=lang==='ja-JP'?.8:+$('rate').value;if(next)u.onend=next;u.onerror=e=>{if(!['interrupted','canceled'].includes(e.error))alert('無法發音，請檢查系統語音設定')};speechSynthesis.speak(u)}
+function allTalk(){stopTalk();let id=seq,i=0;function play(){if(id===seq&&i<D.length)say(D[i++][0],'en-US',()=>setTimeout(play,350))}play()}
+$('talk').innerHTML=D.map(([a,b],i)=>'<article><button onclick="say(D['+i+'][0])">🔊</button><b>'+(i%2?'Guest':'Front Desk')+'</b><p class="en">'+a+'</p><div class="zh">'+b+'</div></article>').join('')
+$('japan').innerHTML=J.map(([a,b,c],i)=>(i===15?'<h2>雙人日文會話</h2>':'')+'<article><button onclick="say(J['+i+'][0],\'ja-JP\')">🔊</button><b class="jp">'+a+'</b> <small class="kana">'+b+'</small><div>'+c+'</div></article>').join('')
+$('quiz').innerHTML=[['How long is the stay?',1,'Two nights','Three nights'],['Where can bags be stored?',0,'Concierge desk','Airport'],['What is the upgrade?',1,'Free meals','A harbor view'],['Where is the market?',0,'Two blocks east','Two blocks west']].map(([q,k,...a])=>'<article>'+q+'<div class="row">'+a.map((v,i)=>'<button onclick="this.parentNode.nextElementSibling.textContent='+(k===i?"'✓ 正確'":"'請再聽一次'")+'">'+v+'</button>').join('')+'</div><b></b></article>').join('')
+function timer(){clearInterval(interval);let t=180;$('clock').textContent='03:00';interval=setInterval(()=>{t--;$('clock').textContent=t?new Date(t*1000).toISOString().slice(14,19):'換人囉！';if(!t)clearInterval(interval)},1000)}
+function schedule(){save();$('week').innerHTML='<b>完成 '+s.days.filter(Boolean).length+' / 7 天</b>'+['英語 20 字、造句與跟讀','日語 15 字、飯店會話、複習英文','英語 20 字、盲聽與角色扮演','日語 15 字、雙人問答、英文複習','英語 20 字、閱讀與口頭摘要','錯題遠征、日語問答與即興口說','影片分享三句或休息'].map((t,i)=>'<label><input type="checkbox" '+(s.days[i]?'checked':'')+' onchange="s.days['+i+']=this.checked;schedule()"> 週'+'一二三四五六日'[i]+'　'+t+'</label>').join('');$('dates').innerHTML='<h3>間隔複習</h3>'+[0,1,3,7,14,30].map((n,i)=>{let d=new Date(s.start);d.setDate(d.getDate()+n);return '<p>'+d.toLocaleDateString('zh-TW')+'　'+['初學','回想拼字','聽寫','隨機測驗','造句','旅行故事'][i]+'</p>'}).join('')}
+if(!s)fresh();else{$('team').value=s.team;$('level').selectedIndex=s.level;draw()}tab(0);schedule()
+</script></html>
