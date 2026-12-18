@@ -4,6 +4,7 @@
 </style>
 <h1>⚔ WORD QUEST <small style="font-size:13px">勇士的秘寶冒險</small></h1>
 <nav id="tabs"></nav>
+<div class="row"><small>🎧 自然男聲 · 美式英語／日語</small><select id="rate" aria-label="語速" onchange="applyRate()"><option value="0.8">慢速 0.8×</option><option value="1" selected>正常 1×</option><option value="1.15">快速 1.15×</option></select><button onclick="stopTalk()">■ 停止</button><small role="status" id="sound"></small></div>
 <section>
 <div class="row"><select id="team" aria-label="人數" onchange="fresh()"><option value="2">雙人合作</option><option value="1">單人冒險</option></select><select id="level" aria-label="題型" onchange="draw()"><option>中文拼字</option><option>例句填空</option><option>聽音拼字</option></select><button onclick="fresh()">重新開始</button></div>
 <div class="row" id="dash"></div>
@@ -22,10 +23,10 @@
 <details><summary>冒險規則與雙人玩法</summary>同一台裝置輪流拼字，搭檔用該字造句。首次獨立答對得 10 枚金幣，每連對 3 題加 5 枚。拼錯、用提示或看答案後答對得 5 枚，並收進錯題。聽發音不扣分。錯題遠征中獨立答對即可移除。切換人數會重新開始。</details>
 </section>
 <section hidden><h2>旅行單字圖鑑</h2><div class="row"><button onclick="book(false)">全部 20 字</button><button onclick="book(true)">★ 待複習</button><button onclick="review()">錯題遠征</button></div><div id="book"></div></section>
-<section hidden><h2>Grand Harbor Hotel · 飯店入住</h2><div class="row"><button onclick="allTalk()">▶ 全文</button><button onclick="stopTalk()">停止</button><select id="rate" aria-label="語速"><option>0.8</option><option selected>1</option><option>1.15</option></select><button onclick="$('talk').classList.toggle('blind')">切換英文</button><button onclick="$('talk').classList.toggle('nozh')">切換中文</button></div><div id="talk" class="nozh"></div><h2>聽力理解</h2><div id="quiz"></div><article>輪流扮演房客與櫃檯。班機延誤但飯店客滿，請協商延後退房或寄放行李，並詢問附近的道地美食。<p><button onclick="timer()">開始三分鐘挑戰</button> <b id="clock">03:00</b></p></article></section>
+<section hidden><h2>Grand Harbor Hotel · 飯店入住</h2><div class="row"><button onclick="allTalk()">▶ 全文</button><button onclick="$('talk').classList.toggle('blind')">切換英文</button><button onclick="$('talk').classList.toggle('nozh')">切換中文</button></div><div id="talk" class="nozh"></div><h2>聽力理解</h2><div id="quiz"></div><article>輪流扮演房客與櫃檯。班機延誤但飯店客滿，請協商延後退房或寄放行李，並詢問附近的道地美食。<p><button onclick="timer()">開始三分鐘挑戰</button> <b id="clock">03:00</b></p></article></section>
 <section hidden><h2>ホテルでチェックイン</h2><button onclick="$('japan').classList.toggle('blind')">切換日文</button> <button onclick="$('japan').classList.toggle('nokana')">切換讀音</button><div id="japan"></div></section>
 <section hidden><h2>每週學習計畫 · 21:00–21:40</h2><article id="week"></article><button onclick="s.days=[];schedule()">新的一週</button><article id="dates"></article><article>本月主題依序為國際旅行、美食購物、自由行交通與文化交流。本版收錄第一課的旅行單字和入住會話。</article></section>
-<footer id="foot">進度儲存在此瀏覽器 · 發音依裝置語音支援而定</footer>
+<footer id="foot">進度儲存在此瀏覽器 · 男聲合成 · Kokoro Michael / Kumo</footer>
 <script>
 const $=id=>document.getElementById(id),rows=t=>t.split('\n').map(x=>x.split('|'))
 const W=rows(`itinerary|n. 行程表|We reviewed our itinerary before heading to the airport.|我們在前往機場前再次確認了行程表。
@@ -108,7 +109,7 @@ $('example').innerHTML=s.won?'<b>'+w[0]+' · '+w[1]+'</b><p>'+w[2]+'</p>'+w[3]+'
 }
 function miss(){s.miss=true;s.combo=0;if(!s.stars.includes(idx()))s.stars.push(idx());draw()}
 function help(full){if(s.won)return;s.h=full?key().length:Math.min(s.h+1,key().length);miss();$('ans').focus()}
-$('form').onsubmit=e=>{e.preventDefault();if(s.won){s.i++;s.h=0;s.won=s.miss=false;draw();if(idx()!=null)$('ans').focus();return}
+$('form').onsubmit=e=>{e.preventDefault();if(s.won){stopTalk();s.i++;s.h=0;s.won=s.miss=false;draw();if(idx()!=null)$('ans').focus();return}
 let v=$('ans').value.trim().toLowerCase();if(!v)return
 if(v!==key()){miss();$('msg').textContent='再檢查一次拼字，已加入複習。';$('ans').value=v;$('ans').select();return}
 if(!s.miss){s.first++;s.combo++;if(s.rev)s.stars=s.stars.filter(i=>i!==idx())}
@@ -117,9 +118,36 @@ function randomize(a){return [...a].sort(()=>Math.random()-.5)}
 function review(){if(!s.stars.length){tab(1);book(true);return}fresh(randomize(s.stars),true);tab(0)}
 function star(i){s.stars=s.stars.includes(i)?s.stars.filter(j=>j!==i):[...s.stars,i];save();book(filter);draw()}
 function book(f){filter=f;$('book').innerHTML=W.map(([w,m,e,t],i)=>f&&!s.stars.includes(i)?'':'<article><button onclick="star('+i+')">'+(s.stars.includes(i)?'★':'☆')+'</button><button onclick="say(W['+i+'][0])">🔊</button><b>'+w+'</b><details><summary>意思與例句</summary>'+m+'<p>'+e+'</p>'+t+' <button onclick="say(W['+i+'][2])">跟讀</button></details></article>').join('')||'目前沒有錯題，可按 ☆ 加入單字。'}
-function stopTalk(){seq++;window.speechSynthesis?.cancel()}
-function say(t,lang='en-US',next=null){if(!next)stopTalk();if(!window.speechSynthesis)return alert('此瀏覽器不支援語音');let u=new SpeechSynthesisUtterance(t);u.lang=lang;u.rate=lang==='ja-JP'?.8:+$('rate').value;if(next)u.onend=next;u.onerror=e=>{if(!['interrupted','canceled'].includes(e.error))alert('無法發音，請檢查系統語音設定')};speechSynthesis.speak(u)}
-function allTalk(){stopTalk();let id=seq,i=0;function play(){if(id===seq&&i<D.length)say(D[i++][0],'en-US',()=>setTimeout(play,350))}play()}
+const voiceTrack=new Audio(), voiceText=[...W.map(w=>w[0]),'amenities','exploring',...W.map(w=>w[2]),...D.map(d=>d[0]),...J.map(j=>j[0])]
+function applyRate(){
+ voiceTrack.preservesPitch=true
+ voiceTrack.playbackRate=+$('rate').value
+}
+function stopTalk(){
+ seq++
+ voiceTrack.onended=voiceTrack.onerror=null
+ voiceTrack.pause()
+ $('sound').textContent=''
+}
+function say(t,lang='en-US',next=null){
+ if(!next)stopTalk()
+ const id=seq, index=voiceText.indexOf(t)
+ const failed=()=>{if(id===seq)$('sound').textContent='音檔無法播放，請檢查網路後再試。'}
+ if(index<0)return failed()
+ voiceTrack.src='audio/'+String(index).padStart(2,'0')+'.mp3'
+ applyRate()
+ voiceTrack.onerror=failed
+ voiceTrack.onended=()=>{if(id!==seq)return;$('sound').textContent='';if(next)next()}
+ $('sound').textContent='載入中…'
+ voiceTrack.play().then(()=>{if(id===seq)$('sound').textContent='播放中'}).catch(failed)
+}
+function allTalk(){
+ stopTalk()
+ const id=seq
+ let i=0
+ function play(){if(id===seq&&i<D.length)say(D[i++][0],'en-US',()=>setTimeout(play,300))}
+ play()
+}
 $('talk').innerHTML=D.map(([a,b],i)=>'<article><button onclick="say(D['+i+'][0])">🔊</button><b>'+(i%2?'Guest':'Front Desk')+'</b><p class="en">'+a+'</p><div class="zh">'+b+'</div></article>').join('')
 $('japan').innerHTML=J.map(([a,b,c],i)=>(i===15?'<h2>雙人日文會話</h2>':'')+'<article><button onclick="say(J['+i+'][0],\'ja-JP\')">🔊</button><b class="jp">'+a+'</b> <small class="kana">'+b+'</small><div>'+c+'</div></article>').join('')
 $('quiz').innerHTML=[['How long is the stay?',1,'Two nights','Three nights'],['Where can bags be stored?',0,'Concierge desk','Airport'],['What is the upgrade?',1,'Free meals','A harbor view'],['Where is the market?',0,'Two blocks east','Two blocks west']].map(([q,k,...a])=>'<article>'+q+'<div class="row">'+a.map((v,i)=>'<button onclick="this.parentNode.nextElementSibling.textContent='+(k===i?"'✓ 正確'":"'請再聽一次'")+'">'+v+'</button>').join('')+'</div><b></b></article>').join('')
