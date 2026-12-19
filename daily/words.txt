@@ -1,0 +1,4 @@
+2026-12-18 W itinerary,complimentary,accommodate,layover,reimburse,authentic,navigate,spontaneous,amenity,flexible,departure,currency,recommend,reservation,souvenir,delayed,explore,essential,scenic,upgrade
+2026-12-18 J 予約,宿泊,部屋,朝食,夕食,荷物,無料,有料,料金,空室,連泊,景色,出発,延長,預ける
+2026-12-19 en reroute,connection,terminal,shuttle,concourse,screening,declare,allowance,oversized,fragile,carousel,retrieve,trace,compensation,receipt,waive,standby,voucher,reschedule,alternative
+2026-12-19 ja 乗り継ぎ,乗り遅れる,国際線,国内線,搭乗口,保安検査,税関,手荷物,受け取る,割れ物,目印,紛失,問い合わせる,破損,領収書,手数料,空席,食事券,欠航,振替便

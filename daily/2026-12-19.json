@@ -1,0 +1,268 @@
+{
+ "topic": "機場轉機與行李處理",
+ "en": [
+  [
+   "reroute",
+   "v. 改道、改搭其他航線",
+   "Could you reroute us through Seoul if we miss the connection?",
+   "如果趕不上轉機，可以幫我們改經首爾嗎？"
+  ],
+  [
+   "connection",
+   "n. 轉接的班機",
+   "Our connection leaves just forty minutes after we land.",
+   "我們降落後只剩四十分鐘，下一班飛機就要起飛了。"
+  ],
+  [
+   "terminal",
+   "n. 航廈",
+   "A shuttle links this terminal to the international gates.",
+   "有接駁車往返這座航廈與國際線登機門。"
+  ],
+  [
+   "shuttle",
+   "n. 接駁車",
+   "Does the airport shuttle run after midnight?",
+   "機場接駁車過了午夜還有嗎？"
+  ],
+  [
+   "concourse",
+   "n. 航廈大廳、候機長廊",
+   "The lounge is at the far end of the concourse.",
+   "貴賓室在候機長廊最裡面。"
+  ],
+  [
+   "screening",
+   "n. 安全檢查",
+   "Allow extra time for security screening during the holidays.",
+   "假期期間請多留點時間過安檢。"
+  ],
+  [
+   "declare",
+   "v. 向海關申報",
+   "Do I need to declare these packaged snacks?",
+   "這些包裝零食需要申報嗎？"
+  ],
+  [
+   "allowance",
+   "n. 允許的限額",
+   "Does the baggage allowance include a laptop bag?",
+   "行李限額包含筆電包嗎？"
+  ],
+  [
+   "oversized",
+   "adj. 尺寸過大的",
+   "Where can I collect my oversized luggage?",
+   "我在哪裡可以領取超大件行李？"
+  ],
+  [
+   "fragile",
+   "adj. 易碎的",
+   "Please mark this box as fragile.",
+   "請在這個箱子上標示易碎。"
+  ],
+  [
+   "carousel",
+   "n. 行李轉盤",
+   "Our bags are on the carousel across from the exit.",
+   "我們的行李在出口對面的轉盤上。"
+  ],
+  [
+   "retrieve",
+   "v. 取回",
+   "Can I retrieve my suitcase before the next flight?",
+   "我能在下一班飛機起飛前取回行李箱嗎？"
+  ],
+  [
+   "trace",
+   "v. 追查下落",
+   "Can you trace my bag using this tag number?",
+   "可以用這個標籤號碼追查我的行李嗎？"
+  ],
+  [
+   "compensation",
+   "n. 補償、賠償",
+   "How do I apply for compensation for a damaged suitcase?",
+   "行李箱損壞要怎麼申請賠償？"
+  ],
+  [
+   "receipt",
+   "n. 收據",
+   "Keep the receipt in case the airline asks for proof.",
+   "留著收據，以防航空公司要求出示證明。"
+  ],
+  [
+   "waive",
+   "v. 免收、免除",
+   "Would you waive the fee if I changed flights today?",
+   "如果我今天改搭別班飛機，可以免收手續費嗎？"
+  ],
+  [
+   "standby",
+   "n. 候補狀態",
+   "Could you put us on standby for an earlier flight?",
+   "能幫我們候補較早的班機嗎？"
+  ],
+  [
+   "voucher",
+   "n. 抵用券",
+   "The airline gave each passenger a meal voucher.",
+   "航空公司發給每位旅客一張餐券。"
+  ],
+  [
+   "reschedule",
+   "v. 重新安排時間",
+   "Can we reschedule our flight for tomorrow morning?",
+   "可以把班機改到明天早上嗎？"
+  ],
+  [
+   "alternative",
+   "n. 替代方案",
+   "Taking the train is a reasonable alternative to waiting overnight.",
+   "比起等上一整晚，搭火車是個合理的替代方案。"
+  ]
+ ],
+ "ja": [
+  [
+   "乗り継ぎ",
+   "のりつぎ",
+   "轉機、轉乘",
+   "乗り継ぎの時間は十分ありますか。",
+   "轉機時間夠嗎？"
+  ],
+  [
+   "乗り遅れる",
+   "のりおくれる",
+   "沒趕上",
+   "急がないと飛行機に乗り遅れるよ。",
+   "再不快點就趕不上飛機了。"
+  ],
+  [
+   "国際線",
+   "こくさいせん",
+   "國際航線",
+   "国際線の出発ロビーは三階です。",
+   "國際線出發大廳在三樓。"
+  ],
+  [
+   "国内線",
+   "こくないせん",
+   "國內航線",
+   "ここで国内線に乗り換えます。",
+   "我們在這裡轉搭國內線。"
+  ],
+  [
+   "搭乗口",
+   "とうじょうぐち",
+   "登機門",
+   "搭乗口が変更になりました。",
+   "登機門變更了。"
+  ],
+  [
+   "保安検査",
+   "ほあんけんさ",
+   "安全檢查",
+   "先に保安検査を受けましょう。",
+   "我們先去過安檢吧。"
+  ],
+  [
+   "税関",
+   "ぜいかん",
+   "海關",
+   "税関で申告書を出しました。",
+   "我在海關交了申報單。"
+  ],
+  [
+   "手荷物",
+   "てにもつ",
+   "隨身行李",
+   "手荷物は一人二個までです。",
+   "隨身行李每人最多兩件。"
+  ],
+  [
+   "受け取る",
+   "うけとる",
+   "領取",
+   "スーツケースはどこで受け取るんですか。",
+   "請問行李箱在哪裡領取？"
+  ],
+  [
+   "割れ物",
+   "われもの",
+   "易碎品",
+   "この箱には割れ物が入っています。",
+   "這個箱子裡裝著易碎品。"
+  ],
+  [
+   "目印",
+   "めじるし",
+   "辨識標記",
+   "目印に青いリボンを付けました。",
+   "我綁了藍色緞帶作為辨識標記。"
+  ],
+  [
+   "紛失",
+   "ふんしつ",
+   "遺失",
+   "パスポートの紛失を届け出ました。",
+   "我已通報護照遺失。"
+  ],
+  [
+   "問い合わせる",
+   "といあわせる",
+   "洽詢",
+   "航空会社に問い合わせるつもりです。",
+   "我打算向航空公司洽詢。"
+  ],
+  [
+   "破損",
+   "はそん",
+   "損壞",
+   "車輪の破損に気づきました。",
+   "我發現輪子壞了。"
+  ],
+  [
+   "領収書",
+   "りょうしゅうしょ",
+   "收據",
+   "領収書を発行していただけますか。",
+   "能請您開立收據嗎？"
+  ],
+  [
+   "手数料",
+   "てすうりょう",
+   "手續費",
+   "変更には手数料がかかりますか。",
+   "變更需要手續費嗎？"
+  ],
+  [
+   "空席",
+   "くうせき",
+   "空位",
+   "窓側に空席はありますか。",
+   "靠窗還有空位嗎？"
+  ],
+  [
+   "食事券",
+   "しょくじけん",
+   "餐券",
+   "この食事券はどこで使えますか。",
+   "這張餐券可以在哪裡用？"
+  ],
+  [
+   "欠航",
+   "けっこう",
+   "航班取消",
+   "強風で午後の便は欠航になりました。",
+   "下午的班機因強風取消了。"
+  ],
+  [
+   "振替便",
+   "ふりかえびん",
+   "替代航班",
+   "振替便を手配していただけますか。",
+   "能幫我安排替代航班嗎？"
+  ]
+ ],
+ "audio": true
+}

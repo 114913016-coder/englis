@@ -3,8 +3,9 @@
 *{box-sizing:border-box}body{margin:auto;padding:16px;max-width:960px;background:#101e2b;color:#eff7f5;font:16px/1.6 system-ui,sans-serif}h1,h2,h3,p{margin:8px 0}h1{letter-spacing:2px;font-size:clamp(21px,4vw,31px)}b,h1,summary,strong{color:#ffda84}small,footer{color:#b2cbd0}nav,.row,form{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}nav{flex-wrap:nowrap;overflow:auto}button,input,select{font:inherit;color:inherit;background:#2c485a;border:0;border-radius:10px;padding:10px 13px;min-height:44px;cursor:pointer;white-space:nowrap}button:hover{filter:brightness(1.15)}button.on,form button{background:#ffda82;color:#202733;font-weight:bold}article,details{background:#1b3243;border:1px solid #344e60;border-radius:16px;margin:10px 0;padding:16px}summary{cursor:pointer}input{background:#10202d;min-width:0;flex:1;border:1px solid #73b7b2;cursor:text}form{flex-wrap:nowrap}#scene{height:clamp(170px,26vw,260px);position:relative;border-radius:16px;background:linear-gradient(var(--sky),#ffeac3);overflow:hidden;isolation:isolate}svg{position:absolute;width:100%;height:100%;inset:0;z-index:-1}#knight,#rock,#loot{position:absolute;bottom:14%;width:10%;height:30%;left:26%;z-index:1}#rock{left:45%;width:12%}#loot{left:81%;font-size:clamp(30px,6vw,57px);height:auto}#knight{height:36%;width:13%;top:auto;inset-inline-start:26%}#rock{top:auto}#scene.win #knight{animation:leap .72s both}#scene.win #rock{animation:fall .35s .35s forwards}@keyframes leap{0%{transform:translate(0)}50%{transform:translate(130%,-112%) rotate(10deg)}100%{transform:translate(270%)}}@keyframes fall{to{transform:translateY(130%) rotate(80deg);opacity:0}}#zone{position:absolute;top:10px;left:10px;background:#102536cc;border-radius:8px;padding:5px 12px;font-size:14px}#bars{display:flex;gap:4px;margin:12px 0}i{flex:1;height:8px;background:#344f60;border-radius:6px}i:nth-child(5n){margin-right:5px}i.ok{background:#77dfb8}i.now{background:#ffcf68}#dash{justify-content:space-between}#dash span{font-size:14px}#msg,#mask,#turn{color:#8ae7ca}#mask{letter-spacing:3px;overflow-wrap:anywhere}#prompt{font-size:clamp(20px,4vw,27px)}label{display:block;padding:12px 0;border-bottom:1px solid #426173}input[type=checkbox]{min-height:0;width:20px;height:20px;accent-color:#7bddc2}label:has(:checked){color:#77dfb8}footer{text-align:center;font-size:13px}section[hidden], [hidden]{display:none!important}#talk article:nth-child(even){background:#20433f;margin-left:5%}#talk article:nth-child(odd){margin-right:5%}.blind .en,.nozh .zh,.blind .jp,.nokana .kana{display:none}#book button,#talk button,#japan button{float:right;margin-left:6px}#book article,#talk article,#japan article{display:flow-root}#book details{border:0;margin:0;padding:4px}button:disabled{opacity:.6}@media(max-width:550px){body{padding:10px}button,select{font-size:14px;padding:9px}article{padding:12px}#dash span{font-size:12px}nav{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}nav button{padding:6px 3px}}
 </style>
 <h1>⚔ WORD QUEST <small style="font-size:13px">勇士的秘寶冒險</small></h1>
+<article style="padding:12px"><b id="topic">每日旅程</b><div class="row"><input style="max-width:185px;padding:6px" type="date" id="date" min="2026-12-18" aria-label="複習日期" onchange="openDay(this.value)"><button id="update" class="on" onclick="openDay(today())">更新今日</button><button onclick="openDay('2026-12-18')">原始課程</button></div><small id="notice" role="status"></small></article>
 <nav id="tabs"></nav>
-<div class="row"><small>🎧 自然男聲 · 美式英語／日語</small><select id="rate" aria-label="語速" onchange="applyRate()"><option value="0.8">慢速 0.8×</option><option value="1" selected>正常 1×</option><option value="1.15">快速 1.15×</option></select><button onclick="stopTalk()">■ 停止</button><small role="status" id="sound"></small></div>
+<div class="row"><small>🎧 英語／日語 · 優先男聲</small><select id="rate" aria-label="語速" onchange="applyRate()"><option value="0.8">慢速 0.8×</option><option value="1" selected>正常 1×</option><option value="1.15">快速 1.15×</option></select><button onclick="stopTalk()">■ 停止</button><small role="status" id="sound"></small></div>
 <section>
 <div class="row"><select id="team" aria-label="人數" onchange="fresh()"><option value="2">雙人合作</option><option value="1">單人冒險</option></select><select id="level" aria-label="題型" onchange="draw()"><option>中文拼字</option><option>例句填空</option><option>聽音拼字</option></select><button onclick="fresh()">重新開始</button></div>
 <div class="row" id="dash"></div>
@@ -22,14 +23,14 @@
 <div class="row"><button onclick="say(key())">🔊 發音</button><button onclick="help(0)">💡 提示</button><button onclick="help(1)">看答案</button></div><div id="msg" role="status"></div><div id="example"></div></article><article id="end" hidden></article>
 <details><summary>冒險規則與雙人玩法</summary>同一台裝置輪流拼字，搭檔用該字造句。首次獨立答對得 10 枚金幣，每連對 3 題加 5 枚。拼錯、用提示或看答案後答對得 5 枚，並收進錯題。聽發音不扣分。錯題遠征中獨立答對即可移除。切換人數會重新開始。</details>
 </section>
-<section hidden><h2>旅行單字圖鑑</h2><div class="row"><button onclick="book(false)">全部 20 字</button><button onclick="book(true)">★ 待複習</button><button onclick="review()">錯題遠征</button></div><div id="book"></div></section>
+<section hidden><h2>英文單字圖鑑</h2><div class="row"><button onclick="book(false)">全部 20 字</button><button onclick="book(true)">★ 待複習</button><button onclick="review()">錯題遠征</button></div><div id="book"></div></section>
 <section hidden><h2>Grand Harbor Hotel · 飯店入住</h2><div class="row"><button onclick="allTalk()">▶ 全文</button><button onclick="$('talk').classList.toggle('blind')">切換英文</button><button onclick="$('talk').classList.toggle('nozh')">切換中文</button></div><div id="talk" class="nozh"></div><h2>聽力理解</h2><div id="quiz"></div><article>輪流扮演房客與櫃檯。班機延誤但飯店客滿，請協商延後退房或寄放行李，並詢問附近的道地美食。<p><button onclick="timer()">開始三分鐘挑戰</button> <b id="clock">03:00</b></p></article></section>
-<section hidden><h2>ホテルでチェックイン</h2><button onclick="$('japan').classList.toggle('blind')">切換日文</button> <button onclick="$('japan').classList.toggle('nokana')">切換讀音</button><div id="japan"></div></section>
-<section hidden><h2>每週學習計畫 · 21:00–21:40</h2><article id="week"></article><button onclick="s.days=[];schedule()">新的一週</button><article id="dates"></article><article>本月主題依序為國際旅行、美食購物、自由行交通與文化交流。本版收錄第一課的旅行單字和入住會話。</article></section>
-<footer id="foot">進度儲存在此瀏覽器 · 男聲合成 · Kokoro Michael / Kumo</footer>
+<section hidden><h2 id="jTitle">日文練習</h2><button onclick="$('japan').classList.toggle('blind')">切換日文</button> <button onclick="$('japan').classList.toggle('nokana')">切換讀音</button><div id="japan"><div id="jaDaily"></div><div id="intro"></div><div id="jpChat"></div></div></section>
+<section hidden><h2>每週學習計畫 · 21:00–21:40</h2><article id="week"></article><button onclick="s.days=[];schedule()">新的一週</button><article id="dates"></article><article>本月主題依序為國際旅行、美食購物、自由行交通與文化交流。每天可練習英、日各 20 字，週計畫可依時間彈性安排。</article></section>
+<footer id="foot">進度儲存在此瀏覽器 · 男聲合成 · Kokoro Michael / Kumo 或裝置語音</footer>
 <script>
 const $=id=>document.getElementById(id),rows=t=>t.split('\n').map(x=>x.split('|'))
-const W=rows(`itinerary|n. 行程表|We reviewed our itinerary before heading to the airport.|我們在前往機場前再次確認了行程表。
+let W=rows(`itinerary|n. 行程表|We reviewed our itinerary before heading to the airport.|我們在前往機場前再次確認了行程表。
 complimentary|adj. 免費贈送的|The hotel offers complimentary breakfast to all guests.|這間飯店為所有房客提供免費早餐。
 accommodate|v. 容納、配合需求|The restaurant can easily accommodate a group of ten.|這間餐廳可以輕鬆容納十人團體。
 layover|n. 轉機停留|We have a three-hour layover in Tokyo before flying to Osaka.|飛往大阪前，我們會在東京轉機停留三小時。
@@ -80,13 +81,12 @@ const J=rows(`予約|よやく|預約
 チェックアウトの後、荷物を預かっていただけますか。|房客|退房後可以幫我寄放行李嗎？
 はい、無料でお預かりいたします。|櫃檯|可以，我們會免費為您保管。
 ありがとうございます。近くにおすすめのお店はありますか。|房客|謝謝，附近有推薦的店嗎？`)
-let s,seq=0,filter=false,interval
-try{s=JSON.parse(localStorage.wordquest26)}catch{}
-function save(){try{localStorage.wordquest26=JSON.stringify(s)}catch{$('foot').textContent='目前瀏覽器無法保留進度'}}
+const baseW=W;let s,seq=0,filter=false,interval
+function save(){persist()}
 function fresh(list=W.map((_,i)=>i),rev=false){s={days:s?.days||[],start:s?.start||Date.now(),stars:s?.stars||[],list,rev,i:0,team:+$('team').value,points:[0,0],first:0,combo:0,h:0,miss:false,won:false};draw()}
-function tab(n){stopTalk();document.querySelectorAll('section').forEach((v,i)=>v.hidden=n!==i);Array.from($('tabs').children).forEach((v,i)=>v.classList.toggle('on',n===i));if(n===1)book(false)}
+function tab(n){stopTalk();document.querySelectorAll('section').forEach((v,i)=>v.hidden=n!==i);Array.from($('tabs').children).forEach((v,i)=>v.classList.toggle('on',n===i));if(n===1&&s)book(false)}
 $('tabs').innerHTML=['闖關','圖鑑','英語','日文','排程'].map((a,i)=>'<button onclick="tab('+i+')">'+a+'</button>').join('')
-const idx=()=>s.list[s.i],key=()=>($('level').selectedIndex===1&&({8:'amenities',16:'exploring'})[idx()])||W[idx()][0]
+const idx=()=>s.list[s.i],key=()=>(W===baseW&&$('level').selectedIndex===1&&({8:'amenities',16:'exploring'})[idx()])||W[idx()][0]
 function draw(){
 s.level=$('level').selectedIndex;save()
 let n=s.i+Number(s.won),total=s.list.length,done=s.i===total,z=Math.min(3,Math.floor(s.i/5)),pts=s.points.join(' ／ '),sc=$('scene')
@@ -124,17 +124,26 @@ function applyRate(){
  voiceTrack.playbackRate=+$('rate').value
 }
 function stopTalk(){
+ window.speechSynthesis?.cancel()
  seq++
  voiceTrack.onended=voiceTrack.onerror=null
  voiceTrack.pause()
  $('sound').textContent=''
 }
-function say(t,lang='en-US',next=null){
+async function say(t,lang='en-US',next=null){
  if(!next)stopTalk()
  const id=seq, index=voiceText.indexOf(t)
  const failed=()=>{if(id===seq)$('sound').textContent='音檔無法播放，請檢查網路後再試。'}
- if(index<0)return failed()
- voiceTrack.src='audio/'+String(index).padStart(2,'0')+'.mp3'
+ const n=dailyText.indexOf(t)
+ if(n>=0&&packed){
+  $('sound').textContent='載入中…'
+  try{
+   const pack=await fetchPack(Math.floor(n/10))
+   if(id!==seq)return
+   voiceTrack.src='data:audio/mpeg;base64,'+pack[n%10]
+  }catch{return deviceVoice(t,lang,id,next)}
+ }else if(index>=0)voiceTrack.src='audio/'+String(index).padStart(2,'0')+'.mp3'
+ else return deviceVoice(t,lang,id,next)
  applyRate()
  voiceTrack.onerror=failed
  voiceTrack.onended=()=>{if(id!==seq)return;$('sound').textContent='';if(next)next()}
@@ -149,9 +158,103 @@ function allTalk(){
  play()
 }
 $('talk').innerHTML=D.map(([a,b],i)=>'<article><button onclick="say(D['+i+'][0])">🔊</button><b>'+(i%2?'Guest':'Front Desk')+'</b><p class="en">'+a+'</p><div class="zh">'+b+'</div></article>').join('')
-$('japan').innerHTML=J.map(([a,b,c],i)=>(i===15?'<h2>雙人日文會話</h2>':'')+'<article><button onclick="say(J['+i+'][0],\'ja-JP\')">🔊</button><b class="jp">'+a+'</b> <small class="kana">'+b+'</small><div>'+c+'</div></article>').join('')
+const originalJA=J.map(([a,b,c],i)=>(i===15?'<h2>雙人日文會話</h2>':'')+'<article><button onclick="say(J['+i+'][0],\'ja-JP\')">🔊</button><b class="jp">'+a+'</b> <small class="kana">'+b+'</small><div>'+c+'</div></article>'); $('intro').innerHTML=originalJA.slice(0,15).join('');$('jpChat').innerHTML=originalJA.slice(15).join('')
 $('quiz').innerHTML=[['How long is the stay?',1,'Two nights','Three nights'],['Where can bags be stored?',0,'Concierge desk','Airport'],['What is the upgrade?',1,'Free meals','A harbor view'],['Where is the market?',0,'Two blocks east','Two blocks west']].map(([q,k,...a])=>'<article>'+q+'<div class="row">'+a.map((v,i)=>'<button onclick="this.parentNode.nextElementSibling.textContent='+(k===i?"'✓ 正確'":"'請再聽一次'")+'">'+v+'</button>').join('')+'</div><b></b></article>').join('')
 function timer(){clearInterval(interval);let t=180;$('clock').textContent='03:00';interval=setInterval(()=>{t--;$('clock').textContent=t?new Date(t*1000).toISOString().slice(14,19):'換人囉！';if(!t)clearInterval(interval)},1000)}
-function schedule(){save();$('week').innerHTML='<b>完成 '+s.days.filter(Boolean).length+' / 7 天</b>'+['英語 20 字、造句與跟讀','日語 15 字、飯店會話、複習英文','英語 20 字、盲聽與角色扮演','日語 15 字、雙人問答、英文複習','英語 20 字、閱讀與口頭摘要','錯題遠征、日語問答與即興口說','影片分享三句或休息'].map((t,i)=>'<label><input type="checkbox" '+(s.days[i]?'checked':'')+' onchange="s.days['+i+']=this.checked;schedule()"> 週'+'一二三四五六日'[i]+'　'+t+'</label>').join('');$('dates').innerHTML='<h3>間隔複習</h3>'+[0,1,3,7,14,30].map((n,i)=>{let d=new Date(s.start);d.setDate(d.getDate()+n);return '<p>'+d.toLocaleDateString('zh-TW')+'　'+['初學','回想拼字','聽寫','隨機測驗','造句','旅行故事'][i]+'</p>'}).join('')}
-if(!s)fresh();else{$('team').value=s.team;$('level').selectedIndex=s.level;draw()}tab(0);schedule()
+function schedule(){save();$('week').innerHTML='<b>完成 '+s.days.filter(Boolean).length+' / 7 天</b>'+['英語 20 字、造句與跟讀','日語 20 字、飯店會話、複習英文','英語 20 字、盲聽與角色扮演','日語 20 字、雙人問答、英文複習','英語 20 字、閱讀與口頭摘要','錯題遠征、日語問答與即興口說','影片分享三句或休息'].map((t,i)=>'<label><input type="checkbox" '+(s.days[i]?'checked':'')+' onchange="s.days['+i+']=this.checked;schedule()"> 週'+'一二三四五六日'[i]+'　'+t+'</label>').join('');$('dates').innerHTML='<h3>間隔複習</h3>'+[0,1,3,7,14,30].map((n,i)=>{let d=new Date(s.start);d.setDate(d.getDate()+n);return '<p>'+d.toLocaleDateString('zh-TW')+'　'+['初學','回想拼字','聽寫','隨機測驗','造句','旅行故事'][i]+'</p>'}).join('')}
+const initial={"topic": "機場轉機與行李處理", "en": [["reroute", "v. 改道、改搭其他航線", "Could you reroute us through Seoul if we miss the connection?", "如果趕不上轉機，可以幫我們改經首爾嗎？"], ["connection", "n. 轉接的班機", "Our connection leaves just forty minutes after we land.", "我們降落後只剩四十分鐘，下一班飛機就要起飛了。"], ["terminal", "n. 航廈", "A shuttle links this terminal to the international gates.", "有接駁車往返這座航廈與國際線登機門。"], ["shuttle", "n. 接駁車", "Does the airport shuttle run after midnight?", "機場接駁車過了午夜還有嗎？"], ["concourse", "n. 航廈大廳、候機長廊", "The lounge is at the far end of the concourse.", "貴賓室在候機長廊最裡面。"], ["screening", "n. 安全檢查", "Allow extra time for security screening during the holidays.", "假期期間請多留點時間過安檢。"], ["declare", "v. 向海關申報", "Do I need to declare these packaged snacks?", "這些包裝零食需要申報嗎？"], ["allowance", "n. 允許的限額", "Does the baggage allowance include a laptop bag?", "行李限額包含筆電包嗎？"], ["oversized", "adj. 尺寸過大的", "Where can I collect my oversized luggage?", "我在哪裡可以領取超大件行李？"], ["fragile", "adj. 易碎的", "Please mark this box as fragile.", "請在這個箱子上標示易碎。"], ["carousel", "n. 行李轉盤", "Our bags are on the carousel across from the exit.", "我們的行李在出口對面的轉盤上。"], ["retrieve", "v. 取回", "Can I retrieve my suitcase before the next flight?", "我能在下一班飛機起飛前取回行李箱嗎？"], ["trace", "v. 追查下落", "Can you trace my bag using this tag number?", "可以用這個標籤號碼追查我的行李嗎？"], ["compensation", "n. 補償、賠償", "How do I apply for compensation for a damaged suitcase?", "行李箱損壞要怎麼申請賠償？"], ["receipt", "n. 收據", "Keep the receipt in case the airline asks for proof.", "留著收據，以防航空公司要求出示證明。"], ["waive", "v. 免收、免除", "Would you waive the fee if I changed flights today?", "如果我今天改搭別班飛機，可以免收手續費嗎？"], ["standby", "n. 候補狀態", "Could you put us on standby for an earlier flight?", "能幫我們候補較早的班機嗎？"], ["voucher", "n. 抵用券", "The airline gave each passenger a meal voucher.", "航空公司發給每位旅客一張餐券。"], ["reschedule", "v. 重新安排時間", "Can we reschedule our flight for tomorrow morning?", "可以把班機改到明天早上嗎？"], ["alternative", "n. 替代方案", "Taking the train is a reasonable alternative to waiting overnight.", "比起等上一整晚，搭火車是個合理的替代方案。"]], "ja": [["乗り継ぎ", "のりつぎ", "轉機、轉乘", "乗り継ぎの時間は十分ありますか。", "轉機時間夠嗎？"], ["乗り遅れる", "のりおくれる", "沒趕上", "急がないと飛行機に乗り遅れるよ。", "再不快點就趕不上飛機了。"], ["国際線", "こくさいせん", "國際航線", "国際線の出発ロビーは三階です。", "國際線出發大廳在三樓。"], ["国内線", "こくないせん", "國內航線", "ここで国内線に乗り換えます。", "我們在這裡轉搭國內線。"], ["搭乗口", "とうじょうぐち", "登機門", "搭乗口が変更になりました。", "登機門變更了。"], ["保安検査", "ほあんけんさ", "安全檢查", "先に保安検査を受けましょう。", "我們先去過安檢吧。"], ["税関", "ぜいかん", "海關", "税関で申告書を出しました。", "我在海關交了申報單。"], ["手荷物", "てにもつ", "隨身行李", "手荷物は一人二個までです。", "隨身行李每人最多兩件。"], ["受け取る", "うけとる", "領取", "スーツケースはどこで受け取るんですか。", "請問行李箱在哪裡領取？"], ["割れ物", "われもの", "易碎品", "この箱には割れ物が入っています。", "這個箱子裡裝著易碎品。"], ["目印", "めじるし", "辨識標記", "目印に青いリボンを付けました。", "我綁了藍色緞帶作為辨識標記。"], ["紛失", "ふんしつ", "遺失", "パスポートの紛失を届け出ました。", "我已通報護照遺失。"], ["問い合わせる", "といあわせる", "洽詢", "航空会社に問い合わせるつもりです。", "我打算向航空公司洽詢。"], ["破損", "はそん", "損壞", "車輪の破損に気づきました。", "我發現輪子壞了。"], ["領収書", "りょうしゅうしょ", "收據", "領収書を発行していただけますか。", "能請您開立收據嗎？"], ["手数料", "てすうりょう", "手續費", "変更には手数料がかかりますか。", "變更需要手續費嗎？"], ["空席", "くうせき", "空位", "窓側に空席はありますか。", "靠窗還有空位嗎？"], ["食事券", "しょくじけん", "餐券", "この食事券はどこで使えますか。", "這張餐券可以在哪裡用？"], ["欠航", "けっこう", "航班取消", "強風で午後の便は欠航になりました。", "下午的班機因強風取消了。"], ["振替便", "ふりかえびん", "替代航班", "振替便を手配していただけますか。", "能幫我安排替代航班嗎？"]], "audio": true}
+const startDay='2026-12-19',today=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Taipei'}).format(new Date())
+let currentDay='classic',requestId=0,dayJA=[],dailyText=[],packed=false
+const dayKey=()=>currentDay==='classic'?'wordquest26':'wordquest26-'+currentDay
+const states={},audioPacks=new Map()
+function persist(){
+ states[dayKey()]=s
+ try{localStorage[dayKey()]=JSON.stringify(s);localStorage.questWeek=JSON.stringify(s.days)}catch{$('foot').textContent='目前瀏覽器只保留本次進度'}
+}
+function loadState(){
+ let week=s?.days
+ s=states[dayKey()]
+ try{s??=JSON.parse(localStorage.getItem(dayKey()));week??=JSON.parse(localStorage.getItem('questWeek'))||s?.days}catch{}
+ $('level').selectedIndex=s?.level||0
+ if(!s)fresh()
+ else{$('team').value=s.team;draw()}
+ s.days=week||s.days
+ schedule()
+}
+function jpCards(){
+ $('jaDaily').innerHTML=dayJA.map(([w,k,m,e,t],i)=>'<article><button onclick="say(dayJA['+i+'][0],\'ja-JP\')">🔊 單字</button><small>'+(i+1)+' / 20</small><br><b class="jp">'+w+'</b> <span class="kana">'+k+'</span><div>'+m+'</div><p class="jp">'+e+'</p><button onclick="say(dayJA['+i+'][3],\'ja-JP\')">🔊 例句</button>'+t+'</article>').join('')
+}
+function applyLesson(date,data){
+ if(s)persist()
+ stopTalk()
+ currentDay=date;W=data?.en||baseW;dayJA=data?.ja||[]
+ dailyText=data?W.flatMap((r,i)=>[r[0],r[2],dayJA[i][0],dayJA[i][3]]):[]
+ packed=!!data?.audio
+ audioPacks.clear()
+ $('date').value=data?date:'2026-12-18'
+ $('topic').textContent=data?date+' · '+data.topic+'　英 20 ／ 日 20':'12/18 · 旅行入門　英 20 ／ 日 15'
+ $('intro').hidden=!!data
+ $('jTitle').textContent=data?'日文練習 · '+data.topic:'ホテルでチェックイン'
+ $('ans').value=''
+ jpCards();loadState();book(false);markDay()
+ if(packed)fetchPack(0).catch(()=>{})
+}
+function markDay(){
+ $('update').textContent=currentDay===today()?'更新今日':'回到今日'
+ $('date').max=today()
+}
+function validate(d){
+ const clean=t=>typeof t==='string'&&t.trim()&&!/[<>&]/.test(t)
+ return clean(d.topic)&&['en','ja'].every(k=>Array.isArray(d[k])&&d[k].length===20&&d[k].every(r=>Array.isArray(r)&&r.length===(k==='en'?4:5)&&r.every(clean))&&new Set(d[k].map(r=>r[0].trim().toLowerCase())).size===20)&&d.en.every(r=>r[2].includes(r[0]))
+}
+async function openDay(date){
+ const ticket=++requestId
+ $('notice').textContent='正在檢查題庫…'
+ if(date==='2026-12-18'){applyLesson('classic');$('notice').textContent='';return}
+ if(!date||date<startDay||date>today()){$('notice').textContent='請選擇已開放的日期。';return}
+ try{
+  const r=await fetch('daily/'+date+'.json?v='+Date.now(),{cache:'no-store'})
+  if(!r.ok)throw Error()
+  const data=await r.json()
+  if(!validate(data))throw Error()
+  if(ticket!==requestId)return
+  applyLesson(date,data)
+  try{localStorage['lesson-'+date]=JSON.stringify(data);if(date>(localStorage.lastQuestDay||''))localStorage.lastQuestDay=date}catch{}
+  $('notice').textContent=date===today()?'已載入今日題庫，進度已保留。':'正在複習歷史題庫。'
+ }catch{
+  if(ticket!==requestId)return
+  let cached,prior
+  try{prior=localStorage['lesson-'+date]?date:localStorage.lastQuestDay;cached=JSON.parse(localStorage['lesson-'+prior])}catch{}
+  if(cached&&validate(cached)&&(prior===date||!s))applyLesson(prior,cached)
+  if(!s)applyLesson(startDay,initial)
+  $('date').value=currentDay==='classic'?'2026-12-18':currentDay
+  $('notice').textContent=date+' 尚未取得更新，保留目前題庫，請稍後重試。'
+ }
+}
+function fetchPack(n){
+ if(!audioPacks.has(n))audioPacks.set(n,fetch('daily/'+currentDay+'-'+n+'.json').then(r=>{if(!r.ok)throw Error();return r.json()}))
+ return audioPacks.get(n)
+}
+function deviceVoice(t,lang,id,next){
+ if(id!==seq)return
+ if(!window.speechSynthesis){$('sound').textContent='此裝置沒有可用語音';return}
+ const u=new SpeechSynthesisUtterance(t),v=speechSynthesis.getVoices().filter(x=>x.lang.replace('_','-')===lang)
+ u.voice=v.find(x=>/Alex\b|Daniel|Aaron|Evan|Nathan|Tom\b|Guy\b|David|Christopher|Mark\b|Andrew|Otoya|Keita|Ichiro|Daichi|Takumi|Naoki|男性|\bmale\b/i.test(x.name))||v[0]||null
+ u.lang=lang;u.rate=+$('rate').value
+ $('sound').textContent='裝置語音'
+ u.onend=()=>{if(id===seq){$('sound').textContent='';next?.()}}
+ u.onerror=()=>{if(id===seq)$('sound').textContent='請確認裝置語音設定'}
+ speechSynthesis.speak(u)
+}
+function boot(){
+ applyLesson(startDay,initial)
+ $('date').max=today()
+ openDay(today())
+ let before=today()
+ function check(){if(before!==today()){before=today();markDay();$('notice').textContent='新的一天開始了，按「回到今日」載入新題。'}}
+ setInterval(check,60000)
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()})
+}
+
+tab(0);boot()
 </script></html>
