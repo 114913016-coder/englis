@@ -4,3 +4,5 @@
 2026-12-19 ja 乗り継ぎ,乗り遅れる,国際線,国内線,搭乗口,保安検査,税関,手荷物,受け取る,割れ物,目印,紛失,問い合わせる,破損,領収書,手数料,空席,食事券,欠航,振替便
 2026-12-20 en specialty,seasonal,locally,assortment,portion,appetizer,broth,ingredient,savory,tender,crispy,texture,substitute,omit,separately,extra,refill,container,itemized,split
 2026-12-20 ja 名物,旬,地元,盛り合わせ,大盛り,前菜,出汁,食材,甘辛い,柔らかい,揚げたて,食感,変更,抜き,別添え,取り皿,おかわり,持ち帰り,明細,割り勘
+2026-12-21 en browse,display,inventory,restock,fitting,snug,roomy,adjustable,breathable,lining,crease,shrink,alteration,hem,defect,exchange,refund,eligible,proof,deadline
+2026-12-21 ja 品揃え,売り場,在庫,再入荷,試着,きつい,ゆったり,肩幅,通気性,裏地,素材,縮む,裾上げ,仕上がり,ほつれ,交換,返金,対象外,値札,返品

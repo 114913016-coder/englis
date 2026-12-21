@@ -1,0 +1,268 @@
+{
+ "topic": "服飾店試穿、修改與退換貨",
+ "en": [
+  [
+   "browse",
+   "v. 隨意逛逛、瀏覽",
+   "Do you mind if I browse for a bit before trying anything on?",
+   "我可以先逛一下再試穿嗎？"
+  ],
+  [
+   "display",
+   "n. 展示、陳列",
+   "Is the coat in the window display for sale?",
+   "櫥窗裡展示的那件大衣有在賣嗎？"
+  ],
+  [
+   "inventory",
+   "n. 庫存",
+   "Could you check your inventory for a smaller size?",
+   "能幫我查一下還有沒有小一號的嗎？"
+  ],
+  [
+   "restock",
+   "v. 補貨",
+   "When do you expect to restock these sandals?",
+   "這款涼鞋預計什麼時候補貨？"
+  ],
+  [
+   "fitting",
+   "n. 試衣、試穿調整",
+   "Can I schedule a fitting for my suit on Friday?",
+   "可以預約星期五試穿我的西裝嗎？"
+  ],
+  [
+   "snug",
+   "adj. 貼身的、略緊的",
+   "These jeans feel a little snug around the waist.",
+   "這條牛仔褲的腰圍有點緊。"
+  ],
+  [
+   "roomy",
+   "adj. 寬鬆的、空間充裕的",
+   "I need a jacket with roomy sleeves for layering.",
+   "我需要一件袖子寬鬆、方便多層穿搭的外套。"
+  ],
+  [
+   "adjustable",
+   "adj. 可調整的",
+   "Does this bag have an adjustable strap?",
+   "這個包包的背帶可以調整長度嗎？"
+  ],
+  [
+   "breathable",
+   "adj. 透氣的",
+   "Is this fabric breathable enough for a humid summer?",
+   "這種布料夠透氣，適合濕熱的夏天嗎？"
+  ],
+  [
+   "lining",
+   "n. 衣物的內裡",
+   "Can I remove the lining on warmer days?",
+   "天氣比較暖和時，可以把內裡拆下來嗎？"
+  ],
+  [
+   "crease",
+   "v. 起皺、產生摺痕",
+   "Does this shirt crease easily in a suitcase?",
+   "這件襯衫放進行李箱容易皺嗎？"
+  ],
+  [
+   "shrink",
+   "v. 縮水",
+   "Will this sweater shrink if I wash it in warm water?",
+   "這件毛衣用溫水洗會縮水嗎？"
+  ],
+  [
+   "alteration",
+   "n. 衣物修改",
+   "How much would a minor alteration to the waist cost?",
+   "稍微修改一下腰圍要多少錢？"
+  ],
+  [
+   "hem",
+   "n. 衣襬、褲腳的摺邊",
+   "Could you raise the hem by two centimeters?",
+   "可以把下襬改短兩公分嗎？"
+  ],
+  [
+   "defect",
+   "n. 瑕疵、缺陷",
+   "I noticed a small defect near the zipper.",
+   "我注意到拉鍊旁有個小瑕疵。"
+  ],
+  [
+   "exchange",
+   "v. 換貨、交換",
+   "Could I exchange these shoes for a larger pair?",
+   "我可以把這雙鞋換成大一號的嗎？"
+  ],
+  [
+   "refund",
+   "n. 退款",
+   "How long will it take for the refund to appear on my statement?",
+   "退款需要多久才會顯示在我的帳單上？"
+  ],
+  [
+   "eligible",
+   "adj. 符合資格的",
+   "Are discounted items eligible for returns?",
+   "特價商品也可以退貨嗎？"
+  ],
+  [
+   "proof",
+   "n. 證明、憑證",
+   "Can I use this email as proof of purchase?",
+   "這封電子郵件可以當作購買憑證嗎？"
+  ],
+  [
+   "deadline",
+   "n. 截止日期、期限",
+   "What is the deadline for returning a gift?",
+   "收到的禮物最晚可以在哪天退貨？"
+  ]
+ ],
+ "ja": [
+  [
+   "品揃え",
+   "しなぞろえ",
+   "商品種類與選擇",
+   "この店は靴の品揃えが豊富です。",
+   "這家店的鞋款選擇很豐富。"
+  ],
+  [
+   "売り場",
+   "うりば",
+   "賣場、商品專區",
+   "婦人服の売り場は何階ですか。",
+   "女裝區在幾樓？"
+  ],
+  [
+   "在庫",
+   "ざいこ",
+   "庫存",
+   "この色はまだ在庫がありますか。",
+   "這個顏色還有現貨嗎？"
+  ],
+  [
+   "再入荷",
+   "さいにゅうか",
+   "再次到貨、補貨",
+   "再入荷の予定はありますか。",
+   "這款還會再進貨嗎？"
+  ],
+  [
+   "試着",
+   "しちゃく",
+   "試穿",
+   "このジャケットを試着してもいいですか。",
+   "我可以試穿這件外套嗎？"
+  ],
+  [
+   "きつい",
+   "きつい",
+   "緊的、勒人的",
+   "座ると腰回りが少しきついです。",
+   "坐下來時腰部有點緊。"
+  ],
+  [
+   "ゆったり",
+   "ゆったり",
+   "寬鬆地、寬舒地",
+   "もう少しゆったりした形が好みです。",
+   "我比較喜歡再寬鬆一點的版型。"
+  ],
+  [
+   "肩幅",
+   "かたはば",
+   "肩寬",
+   "このシャツは肩幅がちょうどいいです。",
+   "這件襯衫的肩寬剛剛好。"
+  ],
+  [
+   "通気性",
+   "つうきせい",
+   "透氣性",
+   "旅行には通気性のいい服を選びます。",
+   "旅行時我會選透氣的衣服。"
+  ],
+  [
+   "裏地",
+   "うらじ",
+   "裡布、內裡",
+   "このスカートには裏地が付いていますか。",
+   "這件裙子有內裡嗎？"
+  ],
+  [
+   "素材",
+   "そざい",
+   "材質",
+   "しわになりにくい素材を探しています。",
+   "我在找不容易起皺的材質。"
+  ],
+  [
+   "縮む",
+   "ちぢむ",
+   "縮小、縮水",
+   "この生地は洗うと縮むことがあります。",
+   "這種布料洗過後有時會縮水。"
+  ],
+  [
+   "裾上げ",
+   "すそあげ",
+   "改短褲腳或裙襬",
+   "このズボンの裾上げをお願いできますか。",
+   "能請你們幫我改短這件褲子的褲腳嗎？"
+  ],
+  [
+   "仕上がり",
+   "しあがり",
+   "完工、完成的狀態",
+   "仕上がりは何時ごろになりますか。",
+   "大概幾點可以改好呢？"
+  ],
+  [
+   "ほつれ",
+   "ほつれ",
+   "脫線、鬆線",
+   "袖にほつれがあるので、別の物を見せてください。",
+   "袖子有點脫線，請拿另一件給我看看。"
+  ],
+  [
+   "交換",
+   "こうかん",
+   "交換、換貨",
+   "同じ値段の別の色と交換できますか。",
+   "可以換成相同價錢的其他顏色嗎？"
+  ],
+  [
+   "返金",
+   "へんきん",
+   "退款",
+   "返金には一週間ほどかかります。",
+   "退款大約需要一週。"
+  ],
+  [
+   "対象外",
+   "たいしょうがい",
+   "不適用、不在範圍內",
+   "セール品は返品の対象外です。",
+   "特價商品不適用退貨服務。"
+  ],
+  [
+   "値札",
+   "ねふだ",
+   "價錢吊牌、標價牌",
+   "値札はまだ外していません。",
+   "我還沒把價格吊牌拆掉。"
+  ],
+  [
+   "返品",
+   "へんぴん",
+   "退貨",
+   "返品する場合は、レシートをお持ちください。",
+   "如果要退貨，請帶購物收據。"
+  ]
+ ],
+ "audio": true
+}
