@@ -1,0 +1,268 @@
+{
+ "topic": "搭火車自由行：購票、轉乘與停駛應變",
+ "en": [
+  [
+   "destination",
+   "n. 目的地",
+   "Enter your destination to see the available routes.",
+   "輸入目的地就能看到可搭乘的路線。"
+  ],
+  [
+   "timetable",
+   "n. 時刻表",
+   "Does this timetable apply on public holidays too?",
+   "這張時刻表也適用於國定假日嗎？"
+  ],
+  [
+   "weekday",
+   "n. 平日",
+   "The last train leaves earlier on Sundays than on a weekday.",
+   "星期日的末班車比平日早發車。"
+  ],
+  [
+   "fare",
+   "n. 車資、票價",
+   "Does the fare include a seat on the express train?",
+   "這個票價包含快車的座位嗎？"
+  ],
+  [
+   "surcharge",
+   "n. 附加費",
+   "Is there a surcharge for reserving a window seat?",
+   "預訂靠窗座位要另外付費嗎？"
+  ],
+  [
+   "adjacent",
+   "adj. 相鄰的",
+   "Are there two adjacent seats in the same carriage?",
+   "同一節車廂還有兩個相鄰的座位嗎？"
+  ],
+  [
+   "carriage",
+   "n. 火車車廂",
+   "The quiet carriage is at the front of the train.",
+   "寧靜車廂在列車前端。"
+  ],
+  [
+   "validate",
+   "v. 使票券生效、驗票",
+   "Where do I need to validate my ticket before boarding?",
+   "上車前要到哪裡驗票讓車票生效？"
+  ],
+  [
+   "balance",
+   "n. 餘額",
+   "How can I check the balance on my transit card?",
+   "我要怎麼查交通卡餘額？"
+  ],
+  [
+   "recharge",
+   "v. 加值、儲值",
+   "Can I recharge my travel card with cash here?",
+   "我可以在這裡用現金幫交通卡加值嗎？"
+  ],
+  [
+   "platform",
+   "n. 月台",
+   "Which platform does the train to Kyoto leave from?",
+   "往京都的列車從哪個月台發車？"
+  ],
+  [
+   "outbound",
+   "adj. 從市區往外行駛的",
+   "The outbound train stops near our hotel in the suburbs.",
+   "出城的列車會停在我們住的郊區飯店附近。"
+  ],
+  [
+   "bypass",
+   "v. 略過、繞過",
+   "Does the express train bypass the station by the museum?",
+   "快車會跳過博物館旁的那一站嗎？"
+  ],
+  [
+   "transfer",
+   "v. 轉乘、換車",
+   "Where should we transfer to the coastal line?",
+   "我們該在哪一站轉搭海岸線？"
+  ],
+  [
+   "underpass",
+   "n. 地下通道",
+   "Take the underpass to reach the opposite platform.",
+   "走地下通道就能到對面的月台。"
+  ],
+  [
+   "accessible",
+   "adj. 可無障礙通行的",
+   "Is the north entrance accessible to wheelchair users?",
+   "北入口方便輪椅使用者通行嗎？"
+  ],
+  [
+   "disruption",
+   "n. 交通中斷、營運受阻",
+   "The announcement mentioned a service disruption on the coastal line.",
+   "廣播提到海岸線的列車服務受到影響。"
+  ],
+  [
+   "resume",
+   "v. 恢復、重新開始",
+   "When will train services resume after the storm?",
+   "暴風雨過後，列車什麼時候會恢復行駛？"
+  ],
+  [
+   "terminus",
+   "n. 路線終點站",
+   "We stayed on the train all the way to the terminus.",
+   "我們一路坐到終點站才下車。"
+  ],
+  [
+   "locker",
+   "n. 置物櫃",
+   "Is there a locker big enough for this suitcase?",
+   "有放得下這個行李箱的置物櫃嗎？"
+  ]
+ ],
+ "ja": [
+  [
+   "行き先",
+   "いきさき",
+   "目的地、開往方向",
+   "乗る前に電車の行き先を確認しました。",
+   "上車前我確認了列車開往哪裡。"
+  ],
+  [
+   "時刻表",
+   "じこくひょう",
+   "時刻表",
+   "休日の時刻表はどこにありますか。",
+   "假日的時刻表在哪裡？"
+  ],
+  [
+   "平日",
+   "へいじつ",
+   "平日",
+   "平日の朝は電車が混みます。",
+   "平日早上電車很擠。"
+  ],
+  [
+   "運賃",
+   "うんちん",
+   "車資",
+   "子どもの運賃はいくらですか。",
+   "兒童票價是多少？"
+  ],
+  [
+   "指定席",
+   "していせき",
+   "對號座、指定席",
+   "窓側の指定席を二枚お願いします。",
+   "請給我兩張靠窗的對號座車票。"
+  ],
+  [
+   "通路側",
+   "つうろがわ",
+   "靠走道的一側",
+   "できれば通路側の席がいいです。",
+   "可以的話，我想坐靠走道的位子。"
+  ],
+  [
+   "車両",
+   "しゃりょう",
+   "車廂、車輛",
+   "一番後ろの車両に乗りましょう。",
+   "我們搭最後一節車廂吧。"
+  ],
+  [
+   "改札口",
+   "かいさつぐち",
+   "驗票閘口",
+   "中央の改札口で待ち合わせましょう。",
+   "我們在中央驗票口碰面吧。"
+  ],
+  [
+   "残高",
+   "ざんだか",
+   "餘額",
+   "カードの残高が足りませんでした。",
+   "我的卡片餘額不足。"
+  ],
+  [
+   "券売機",
+   "けんばいき",
+   "自動售票機",
+   "この券売機でカードにチャージできますか。",
+   "這台售票機可以幫卡片加值嗎？"
+  ],
+  [
+   "乗り場",
+   "のりば",
+   "乘車處",
+   "空港行きの電車の乗り場はどこですか。",
+   "往機場的電車在哪裡搭？"
+  ],
+  [
+   "各駅停車",
+   "かくえきていしゃ",
+   "每站都停的普通車",
+   "各駅停車なら次の駅で降りられます。",
+   "搭每站都停的普通車就能在下一站下車。"
+  ],
+  [
+   "通過",
+   "つうか",
+   "通過、不停靠",
+   "この電車は次の駅を通過します。",
+   "這班電車下一站不停靠。"
+  ],
+  [
+   "乗り換え",
+   "のりかえ",
+   "轉乘、換車",
+   "乗り換えにどのくらい時間がかかりますか。",
+   "轉乘大概要花多久？"
+  ],
+  [
+   "地下道",
+   "ちかどう",
+   "地下道",
+   "この地下道は東口まで続いています。",
+   "這條地下道一直通到東出口。"
+  ],
+  [
+   "段差",
+   "だんさ",
+   "高低差、階差",
+   "段差のない道を教えていただけますか。",
+   "可以告訴我哪條路沒有高低差嗎？"
+  ],
+  [
+   "運転見合わせ",
+   "うんてんみあわせ",
+   "暫停行駛",
+   "大雨で一部の区間は運転見合わせとなっています。",
+   "因為大雨，部分路段暫停行駛。"
+  ],
+  [
+   "再開",
+   "さいかい",
+   "恢復、重新開始",
+   "運転再開の見込みはありますか。",
+   "預計能恢復行駛嗎？"
+  ],
+  [
+   "終点",
+   "しゅうてん",
+   "終點站",
+   "終点まであと何駅ですか。",
+   "到終點站還有幾站？"
+  ],
+  [
+   "両替",
+   "りょうがえ",
+   "兌換、換零錢",
+   "ロッカーを使いたいので、小銭に両替できますか。",
+   "我想用置物櫃，可以幫我換零錢嗎？"
+  ]
+ ],
+ "audio": true
+}

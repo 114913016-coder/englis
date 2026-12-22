@@ -6,3 +6,5 @@
 2026-12-20 ja 名物,旬,地元,盛り合わせ,大盛り,前菜,出汁,食材,甘辛い,柔らかい,揚げたて,食感,変更,抜き,別添え,取り皿,おかわり,持ち帰り,明細,割り勘
 2026-12-21 en browse,display,inventory,restock,fitting,snug,roomy,adjustable,breathable,lining,crease,shrink,alteration,hem,defect,exchange,refund,eligible,proof,deadline
 2026-12-21 ja 品揃え,売り場,在庫,再入荷,試着,きつい,ゆったり,肩幅,通気性,裏地,素材,縮む,裾上げ,仕上がり,ほつれ,交換,返金,対象外,値札,返品
+2026-12-22 en destination,timetable,weekday,fare,surcharge,adjacent,carriage,validate,balance,recharge,platform,outbound,bypass,transfer,underpass,accessible,disruption,resume,terminus,locker
+2026-12-22 ja 行き先,時刻表,平日,運賃,指定席,通路側,車両,改札口,残高,券売機,乗り場,各駅停車,通過,乗り換え,地下道,段差,運転見合わせ,再開,終点,両替
