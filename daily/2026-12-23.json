@@ -1,0 +1,268 @@
+{
+ "topic": "博物館看展：購票、導覽與欣賞文物",
+ "en": [
+  [
+   "admission",
+   "n. 入場費、入場資格",
+   "Does admission include the special exhibition upstairs?",
+   "入場費包含樓上的特展嗎？"
+  ],
+  [
+   "exhibition",
+   "n. 展覽",
+   "The photography exhibition runs through the end of March.",
+   "攝影展將展到三月底。"
+  ],
+  [
+   "permanent",
+   "adj. 常設的、永久的",
+   "Which floor houses the permanent collection?",
+   "常設館藏在哪一層樓？"
+  ],
+  [
+   "advance",
+   "n. 事先、提前",
+   "Do we need to book the guided tour in advance?",
+   "我們需要事先預約導覽嗎？"
+  ],
+  [
+   "availability",
+   "n. 可預訂的名額或時段",
+   "Could you check availability for the afternoon tour?",
+   "可以幫我查一下下午的導覽還有名額嗎？"
+  ],
+  [
+   "queue",
+   "n. 等候的隊伍",
+   "Is this the queue for visitors with online tickets?",
+   "網路購票的觀眾是在這裡排隊嗎？"
+  ],
+  [
+   "brochure",
+   "n. 簡介手冊、摺頁",
+   "The brochure includes a map of the sculpture garden.",
+   "簡介摺頁裡有雕塑花園的地圖。"
+  ],
+  [
+   "gallery",
+   "n. 展廳、藝廊",
+   "The gallery at the end of the hall features local artists.",
+   "走廊盡頭的展廳展出當地藝術家的作品。"
+  ],
+  [
+   "curator",
+   "n. 策展人、館藏研究員",
+   "The curator explained why the two portraits hang side by side.",
+   "策展人解釋了為什麼這兩幅肖像畫要並排展示。"
+  ],
+  [
+   "commentary",
+   "n. 解說、旁白",
+   "The audio commentary draws attention to the tiny boats in the distance.",
+   "語音解說提醒大家留意遠方的小船。"
+  ],
+  [
+   "caption",
+   "n. 圖說、照片說明",
+   "The caption identifies the woman standing beside the lighthouse.",
+   "圖說介紹了站在燈塔旁的女子是誰。"
+  ],
+  [
+   "artifact",
+   "n. 文物、人工製品",
+   "Which artifact tells us the most about daily life in this village?",
+   "哪件文物最能讓我們了解這座村莊的日常生活？"
+  ],
+  [
+   "replica",
+   "n. 複製品",
+   "Visitors can handle a replica of the clay pot.",
+   "參觀者可以拿起陶罐的複製品。"
+  ],
+  [
+   "authenticity",
+   "n. 真實性、真偽",
+   "How did experts verify the authenticity of this letter?",
+   "專家如何鑑定這封信的真偽？"
+  ],
+  [
+   "restoration",
+   "n. 修復、復原",
+   "The painting is back on view after a year of restoration.",
+   "這幅畫經過一年的修復後重新展出。"
+  ],
+  [
+   "preserve",
+   "v. 保存、保護",
+   "Dim lighting helps preserve the colors of these fabrics.",
+   "較暗的燈光有助於保存這些織物的色彩。"
+  ],
+  [
+   "interactive",
+   "adj. 互動式的",
+   "An interactive map shows how the coastline has changed over time.",
+   "互動式地圖呈現了海岸線隨時間的變化。"
+  ],
+  [
+   "permission",
+   "n. 許可、允許",
+   "Do I need permission to sketch in this room?",
+   "在這間展廳畫素描需要先取得許可嗎？"
+  ],
+  [
+   "reentry",
+   "n. 再次入場",
+   "Does this ticket allow reentry after lunch?",
+   "用這張票可以在午餐後再次入場嗎？"
+  ],
+  [
+   "catalogue",
+   "n. 展覽圖錄、目錄",
+   "Does the exhibition catalogue include sketches by the artist?",
+   "展覽圖錄收錄了這位藝術家的素描嗎？"
+  ]
+ ],
+ "ja": [
+  [
+   "入館料",
+   "にゅうかんりょう",
+   "入館費",
+   "入館料に特別展の料金も含まれていますか。",
+   "入館費也包含特展費用嗎？"
+  ],
+  [
+   "企画展",
+   "きかくてん",
+   "主題特展",
+   "今回の企画展では港町の暮らしを紹介しています。",
+   "這次的主題特展介紹港口小鎮的生活。"
+  ],
+  [
+   "常設展",
+   "じょうせつてん",
+   "常設展",
+   "先に常設展を見てから、特別展に行きましょう。",
+   "我們先看常設展，再去看特展吧。"
+  ],
+  [
+   "前売り券",
+   "まえうりけん",
+   "預售票",
+   "前売り券を持っている人もここに並びますか。",
+   "持預售票的人也要在這裡排隊嗎？"
+  ],
+  [
+   "当日券",
+   "とうじつけん",
+   "當日票",
+   "当日券はまだ二枚買えますか。",
+   "現在還能買到兩張當日票嗎？"
+  ],
+  [
+   "入場制限",
+   "にゅうじょうせいげん",
+   "入場人數管制",
+   "混雑のため、入場制限を行っています。",
+   "由於人潮擁擠，目前正實施入場人數管制。"
+  ],
+  [
+   "館内図",
+   "かんないず",
+   "館內平面圖",
+   "館内図で現在地を確認しましょう。",
+   "我們看一下館內平面圖，確認現在的位置吧。"
+  ],
+  [
+   "展示室",
+   "てんじしつ",
+   "展覽室",
+   "この展示室では写真を撮ってもいいですか。",
+   "這間展覽室可以拍照嗎？"
+  ],
+  [
+   "学芸員",
+   "がくげいいん",
+   "博物館專業館員",
+   "学芸員の話を聞いて、絵の見方が変わりました。",
+   "聽了館員的解說後，我看畫的方式改變了。"
+  ],
+  [
+   "音声ガイド",
+   "おんせいがいど",
+   "語音導覽",
+   "中国語の音声ガイドを借りたいです。",
+   "我想借用中文語音導覽。"
+  ],
+  [
+   "解説",
+   "かいせつ",
+   "解說、說明",
+   "作品の横に短い解説があります。",
+   "作品旁有一小段解說。"
+  ],
+  [
+   "出土品",
+   "しゅつどひん",
+   "出土文物",
+   "この出土品は近くの遺跡で見つかりました。",
+   "這件出土文物是在附近的遺址發現的。"
+  ],
+  [
+   "複製品",
+   "ふくせいひん",
+   "複製品",
+   "手で触れられるのは複製品だけです。",
+   "只有複製品可以用手觸摸。"
+  ],
+  [
+   "実物",
+   "じつぶつ",
+   "實物、真品",
+   "実物は写真で見るよりずっと小さいですね。",
+   "實物比照片上看起來小多了呢。"
+  ],
+  [
+   "修復",
+   "しゅうふく",
+   "修復",
+   "壁画の修復には三年かかりました。",
+   "修復這幅壁畫花了三年。"
+  ],
+  [
+   "保存",
+   "ほぞん",
+   "保存、維護",
+   "古い資料の保存には湿度の管理が欠かせません。",
+   "保存老舊資料少不了濕度管理。"
+  ],
+  [
+   "体験",
+   "たいけん",
+   "親身體驗",
+   "ここでは昔の印刷技術を体験できます。",
+   "這裡可以親身體驗早期的印刷技術。"
+  ],
+  [
+   "撮影禁止",
+   "さつえいきんし",
+   "禁止拍攝",
+   "この先は撮影禁止です。",
+   "從這裡往前禁止拍攝。"
+  ],
+  [
+   "再入場",
+   "さいにゅうじょう",
+   "再次入場",
+   "再入場の際は半券をお見せください。",
+   "再次入場時請出示票根。"
+  ],
+  [
+   "図録",
+   "ずろく",
+   "展覽圖錄",
+   "図録を買って、家でもう一度作品を楽しみたいです。",
+   "我想買本圖錄，回家再欣賞一次這些作品。"
+  ]
+ ],
+ "audio": true
+}

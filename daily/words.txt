@@ -8,3 +8,5 @@
 2026-12-21 ja 品揃え,売り場,在庫,再入荷,試着,きつい,ゆったり,肩幅,通気性,裏地,素材,縮む,裾上げ,仕上がり,ほつれ,交換,返金,対象外,値札,返品
 2026-12-22 en destination,timetable,weekday,fare,surcharge,adjacent,carriage,validate,balance,recharge,platform,outbound,bypass,transfer,underpass,accessible,disruption,resume,terminus,locker
 2026-12-22 ja 行き先,時刻表,平日,運賃,指定席,通路側,車両,改札口,残高,券売機,乗り場,各駅停車,通過,乗り換え,地下道,段差,運転見合わせ,再開,終点,両替
+2026-12-23 en admission,exhibition,permanent,advance,availability,queue,brochure,gallery,curator,commentary,caption,artifact,replica,authenticity,restoration,preserve,interactive,permission,reentry,catalogue
+2026-12-23 ja 入館料,企画展,常設展,前売り券,当日券,入場制限,館内図,展示室,学芸員,音声ガイド,解説,出土品,複製品,実物,修復,保存,体験,撮影禁止,再入場,図録
