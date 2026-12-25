@@ -1,0 +1,268 @@
+{
+ "topic": "聖誕聚會、邀約與待客禮儀",
+ "en": [
+  [
+   "invitation",
+   "n. 邀請、邀請函",
+   "Does the invitation say whether we can bring a guest?",
+   "邀請函上有寫能不能帶一位朋友同行嗎？"
+  ],
+  [
+   "gathering",
+   "n. 聚會",
+   "We're having a small gathering at our place on Christmas Day.",
+   "聖誕節當天我們要在家裡辦一場小聚會。"
+  ],
+  [
+   "coordinate",
+   "v. 協調、統籌",
+   "Let's coordinate our schedules before we settle on a time.",
+   "我們先協調一下彼此的行程，再敲定時間吧。"
+  ],
+  [
+   "prior",
+   "adj. 事先安排好的、先前的",
+   "I have a prior commitment, but I can join you for dessert.",
+   "我已經有約了，不過可以趕來跟你們一起吃甜點。"
+  ],
+  [
+   "decline",
+   "v. 婉拒",
+   "I had to decline the invitation because I was working that night.",
+   "我那晚得上班，只好婉拒邀請。"
+  ],
+  [
+   "headcount",
+   "n. 出席人數",
+   "Could you give me a final headcount by Friday so I can order the cake?",
+   "可以在週五前告訴我確定的出席人數，方便我訂蛋糕嗎？"
+  ],
+  [
+   "potluck",
+   "n. 每人帶一道菜分享的聚餐",
+   "What are you bringing to the neighborhood potluck?",
+   "社區聚餐你打算帶哪道菜去分享？"
+  ],
+  [
+   "contribute",
+   "v. 出一份力、提供",
+   "If you'd like to contribute, we could use a few more chairs.",
+   "如果你想幫忙，我們還缺幾張椅子。"
+  ],
+  [
+   "dietary",
+   "adj. 飲食方面的",
+   "Does anyone have any dietary restrictions I should know about?",
+   "有人有什麼飲食限制需要我留意嗎？"
+  ],
+  [
+   "platter",
+   "n. 盛菜用的大盤子",
+   "Could you arrange the sliced fruit on this platter?",
+   "可以幫我把切好的水果擺在這個大盤子上嗎？"
+  ],
+  [
+   "utensil",
+   "n. 廚房用具、餐具",
+   "Please use a separate serving utensil for each dish.",
+   "請為每道菜各準備一支公用餐具。"
+  ],
+  [
+   "seating",
+   "n. 座位安排",
+   "We changed the seating plan so the cousins could sit together.",
+   "我們調整了座位安排，讓表兄弟姊妹能坐在一起。"
+  ],
+  [
+   "considerate",
+   "adj. 體貼的、替人著想的",
+   "It was considerate of you to save me a seat near the door.",
+   "你特地幫我留了靠門的座位，真體貼。"
+  ],
+  [
+   "mingle",
+   "v. 在人群中走動交談",
+   "I finally had time to mingle with the guests once dinner was ready.",
+   "晚餐準備好後，我總算有時間和賓客們聊聊天了。"
+  ],
+  [
+   "anecdote",
+   "n. 趣聞、軼事",
+   "My aunt shared a funny anecdote about her first Christmas in Japan.",
+   "阿姨分享了她第一次在日本過聖誕節的趣事。"
+  ],
+  [
+   "reminisce",
+   "v. 追憶、聊起往事",
+   "We always reminisce about our school days when we get together.",
+   "我們每次聚會總會聊起學生時代的往事。"
+  ],
+  [
+   "linger",
+   "v. 流連、逗留",
+   "We decided to linger over coffee while the snow fell outside.",
+   "窗外飄著雪，我們決定多坐一會兒，慢慢喝咖啡。"
+  ],
+  [
+   "overstay",
+   "v. 停留過久",
+   "We didn't want to overstay our welcome, so we left after dessert.",
+   "我們怕待太久造成主人困擾，吃完甜點就告辭了。"
+  ],
+  [
+   "hospitality",
+   "n. 熱情款待",
+   "Thank you for your generous hospitality over the holidays.",
+   "謝謝你在假期裡熱情款待我們。"
+  ],
+  [
+   "reciprocate",
+   "v. 回報、回敬",
+   "We'd love to reciprocate by having you over for dinner next month.",
+   "我們想下個月請你們來家裡吃晚餐，回謝你們的招待。"
+  ]
+ ],
+ "ja": [
+  [
+   "招待状",
+   "しょうたいじょう",
+   "邀請函",
+   "招待状に駅からの地図を添えました。",
+   "我在邀請函裡附上了從車站出發的路線圖。"
+  ],
+  [
+   "集まり",
+   "あつまり",
+   "聚會",
+   "今年のクリスマスの集まりは姉の家で開きます。",
+   "今年的聖誕聚會要在姊姊家舉辦。"
+  ],
+  [
+   "日程調整",
+   "にっていちょうせい",
+   "協調日期",
+   "日程調整のため、都合のいい日を教えてください。",
+   "為了協調日期，請告訴我你哪幾天方便。"
+  ],
+  [
+   "先約",
+   "せんやく",
+   "已有的約定",
+   "その日は先約があるので、少し遅れて伺います。",
+   "那天我已經有約了，會晚一點到。"
+  ],
+  [
+   "欠席",
+   "けっせき",
+   "缺席、不出席",
+   "今回は残念ながら欠席します。",
+   "很遺憾，這次我無法出席。"
+  ],
+  [
+   "出欠",
+   "しゅっけつ",
+   "出席與否",
+   "今週中に出欠をお知らせください。",
+   "請在這週內告知是否出席。"
+  ],
+  [
+   "持ち寄り",
+   "もちより",
+   "各自帶來分享",
+   "今年は料理を持ち寄りにしませんか。",
+   "今年要不要改成每個人各帶一道菜來分享？"
+  ],
+  [
+   "分担",
+   "ぶんたん",
+   "分工、分攤",
+   "準備を分担したら、思ったより早く終わりました。",
+   "大家分工準備，比預期還早就完成了。"
+  ],
+  [
+   "苦手",
+   "にがて",
+   "不擅長、不喜歡",
+   "苦手な食べ物があれば、遠慮なく言ってください。",
+   "有不喜歡吃的食物，請儘管告訴我。"
+  ],
+  [
+   "大皿",
+   "おおざら",
+   "大盤子",
+   "彩りよく野菜を大皿に並べました。",
+   "我把蔬菜搭配成繽紛的色彩，擺在大盤子上。"
+  ],
+  [
+   "取り分ける",
+   "とりわける",
+   "分菜、分裝",
+   "ケーキを取り分けるのを手伝ってくれる？",
+   "可以幫忙分一下蛋糕嗎？"
+  ],
+  [
+   "席順",
+   "せきじゅん",
+   "座位次序",
+   "席順はくじで決めましょう。",
+   "我們抽籤決定座位吧。"
+  ],
+  [
+   "気配り",
+   "きくばり",
+   "細心照顧、體貼",
+   "さりげない気配りのおかげで、すぐに緊張がほぐれました。",
+   "多虧對方不著痕跡的體貼，我很快就放鬆下來了。"
+  ],
+  [
+   "打ち解ける",
+   "うちとける",
+   "消除隔閡、熟絡起來",
+   "ゲームのおかげで、初対面の人ともすぐに打ち解けることができました。",
+   "多虧有遊戲，我和初次見面的人也很快就熟絡起來了。"
+  ],
+  [
+   "笑い話",
+   "わらいばなし",
+   "趣事、笑談",
+   "今では笑い話ですが、あの時は本当に焦りました。",
+   "現在說來是件趣事，當時我可真的慌了。"
+  ],
+  [
+   "思い出話",
+   "おもいでばなし",
+   "往事、回憶中的故事",
+   "昔の写真を見ながら、思い出話に花が咲きました。",
+   "我們一邊看老照片，一邊興致勃勃地聊起往事。"
+  ],
+  [
+   "名残惜しい",
+   "なごりおしい",
+   "依依不捨的",
+   "名残惜しいけれど、そろそろ帰らないと。",
+   "雖然很捨不得，但我差不多該回去了。"
+  ],
+  [
+   "長居",
+   "ながい",
+   "久留、久坐",
+   "つい長居してしまって、すみません。",
+   "不好意思，一不小心就待了這麼久。"
+  ],
+  [
+   "おもてなし",
+   "おもてなし",
+   "款待、招待",
+   "温かいおもてなしをありがとうございました。",
+   "謝謝你們的熱情款待。"
+  ],
+  [
+   "お返し",
+   "おかえし",
+   "回禮、回報",
+   "先日のお礼に、何かお返しをしたいです。",
+   "為了感謝你前幾天的招待，我想回個禮。"
+  ]
+ ],
+ "audio": true
+}

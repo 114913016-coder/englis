@@ -12,3 +12,5 @@
 2026-12-23 ja 入館料,企画展,常設展,前売り券,当日券,入場制限,館内図,展示室,学芸員,音声ガイド,解説,出土品,複製品,実物,修復,保存,体験,撮影禁止,再入場,図録
 2026-12-24 en festive,venue,landmark,illumination,stall,vendor,artisan,handcrafted,ornament,wreath,fragrance,sample,bundle,customize,engrave,wrap,recipient,reusable,deposit,compliment
 2026-12-24 ja 華やか,会場,待ち合わせ,点灯,屋台,取り置き,職人,手作り,木製,飾り付け,焼きたて,試食,詰め合わせ,名入れ,刻む,包装,贈り物,持参,返却,心遣い
+2026-12-25 en invitation,gathering,coordinate,prior,decline,headcount,potluck,contribute,dietary,platter,utensil,seating,considerate,mingle,anecdote,reminisce,linger,overstay,hospitality,reciprocate
+2026-12-25 ja 招待状,集まり,日程調整,先約,欠席,出欠,持ち寄り,分担,苦手,大皿,取り分ける,席順,気配り,打ち解ける,笑い話,思い出話,名残惜しい,長居,おもてなし,お返し
