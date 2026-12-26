@@ -14,3 +14,5 @@
 2026-12-24 ja 華やか,会場,待ち合わせ,点灯,屋台,取り置き,職人,手作り,木製,飾り付け,焼きたて,試食,詰め合わせ,名入れ,刻む,包装,贈り物,持参,返却,心遣い
 2026-12-25 en invitation,gathering,coordinate,prior,decline,headcount,potluck,contribute,dietary,platter,utensil,seating,considerate,mingle,anecdote,reminisce,linger,overstay,hospitality,reciprocate
 2026-12-25 ja 招待状,集まり,日程調整,先約,欠席,出欠,持ち寄り,分担,苦手,大皿,取り分ける,席順,気配り,打ち解ける,笑い話,思い出話,名残惜しい,長居,おもてなし,お返し
+2026-12-26 en laundromat,vacant,capacity,load,sort,fabric,delicate,stain,detergent,dispenser,softener,cycle,rinse,spin,malfunction,damp,lint,fade,wrinkle,unattended
+2026-12-26 ja 最寄り,使用中,容量,一度に,色物,生地,手洗い,染み抜き,洗剤,投入口,柔軟剤,所要時間,すすぎ,脱水,故障,生乾き,糸くず,色落ち,干す,忘れ物
