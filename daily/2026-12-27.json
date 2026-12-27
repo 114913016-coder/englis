@@ -1,0 +1,268 @@
+{
+ "topic": "海岸步道健行與潮汐觀察",
+ "en": [
+  [
+   "coastline",
+   "n. 海岸線",
+   "The path follows the coastline all the way to the fishing village.",
+   "這條小徑沿著海岸線一路通往漁村。"
+  ],
+  [
+   "trailhead",
+   "n. 步道起點",
+   "Is there a bus stop near the trailhead?",
+   "步道起點附近有公車站嗎？"
+  ],
+  [
+   "loop",
+   "n. 環狀路線",
+   "Can we complete the loop in an hour without rushing?",
+   "我們慢慢走的話，能在一小時內繞完這一圈嗎？"
+  ],
+  [
+   "junction",
+   "n. 岔路口、交會處",
+   "At the next junction, take the path toward the lighthouse.",
+   "在下個岔路口，走往燈塔的那條路。"
+  ],
+  [
+   "signpost",
+   "n. 路標、指示牌",
+   "The wooden signpost points toward a tiny beach.",
+   "木製路標指向一處小沙灘。"
+  ],
+  [
+   "detour",
+   "n. 繞道、迂迴路線",
+   "We took a short detour to see the old fishing port.",
+   "我們稍微繞了點路，去看看老漁港。"
+  ],
+  [
+   "incline",
+   "n. 斜坡、坡度",
+   "The trail starts with a gentle incline through a pine grove.",
+   "步道一開始是一段穿過松林的緩坡。"
+  ],
+  [
+   "steep",
+   "adj. 陡峭的",
+   "How steep is the climb to the lookout?",
+   "爬上觀景台的那段路有多陡？"
+  ],
+  [
+   "uneven",
+   "adj. 凹凸不平的",
+   "The ground gets uneven just past the bridge.",
+   "一過橋，地面就變得凹凸不平。"
+  ],
+  [
+   "boardwalk",
+   "n. 木棧道",
+   "A narrow boardwalk leads across the dunes.",
+   "一條狹窄的木棧道橫越沙丘。"
+  ],
+  [
+   "overlook",
+   "n. 觀景處、眺望台",
+   "We stopped at the overlook to watch the boats come in.",
+   "我們在觀景處停下腳步，看船隻進港。"
+  ],
+  [
+   "panoramic",
+   "adj. 可一覽全景的",
+   "The café upstairs offers a panoramic view of the bay.",
+   "樓上的咖啡廳可以一覽海灣全景。"
+  ],
+  [
+   "headland",
+   "n. 岬角、突出海面的陸地",
+   "A white lighthouse stands at the tip of the headland.",
+   "一座白色燈塔矗立在岬角的最前端。"
+  ],
+  [
+   "cove",
+   "n. 小海灣",
+   "We spotted a quiet cove between two cliffs.",
+   "我們發現兩座峭壁之間有個寧靜的小海灣。"
+  ],
+  [
+   "tide",
+   "n. 潮汐、潮水",
+   "At low tide, a strip of sand connects the two islands.",
+   "退潮時，一條沙帶會將兩座島連在一起。"
+  ],
+  [
+   "recede",
+   "v. 逐漸退去",
+   "We watched the water recede from the steps below the pier.",
+   "我們看著海水從碼頭下方的階梯逐漸退去。"
+  ],
+  [
+   "sheltered",
+   "adj. 避風的、有遮蔽的",
+   "We found a sheltered spot behind a stone wall for lunch.",
+   "我們在石牆後找到一處避風的地方吃午餐。"
+  ],
+  [
+   "gust",
+   "n. 一陣強風",
+   "A sudden gust of wind blew my hat into a bush.",
+   "突如其來的一陣強風把我的帽子吹進了灌木叢。"
+  ],
+  [
+   "horizon",
+   "n. 地平線、海平線",
+   "We saw a ferry disappear over the horizon.",
+   "我們看著一艘渡輪消失在海平線的另一端。"
+  ],
+  [
+   "dusk",
+   "n. 黃昏、暮色",
+   "By dusk, the lights along the harbor had come on.",
+   "到了黃昏，港邊的燈都亮了。"
+  ]
+ ],
+ "ja": [
+  [
+   "海岸線",
+   "かいがんせん",
+   "海岸線",
+   "海岸線に沿って漁村まで歩きました。",
+   "我們沿著海岸線走到漁村。"
+  ],
+  [
+   "遊歩道",
+   "ゆうほどう",
+   "散步道、步道",
+   "海沿いの遊歩道はどこから始まりますか。",
+   "沿海步道從哪裡開始？"
+  ],
+  [
+   "一周",
+   "いっしゅう",
+   "繞行一圈",
+   "この島を歩いて一周するのにどれくらいかかりますか。",
+   "徒步繞這座島一圈要多久？"
+  ],
+  [
+   "分かれ道",
+   "わかれみち",
+   "岔路口",
+   "次の分かれ道を右に進むと、灯台が見えます。",
+   "在下一個岔路口往右走，就會看到燈塔。"
+  ],
+  [
+   "道しるべ",
+   "みちしるべ",
+   "路標",
+   "古い石の道しるべを見つけました。",
+   "我們發現了一座古老的石製路標。"
+  ],
+  [
+   "寄り道",
+   "よりみち",
+   "順道繞去別處",
+   "帰りに漁港へ寄り道しませんか。",
+   "回程要不要順道去漁港看看？"
+  ],
+  [
+   "緩やか",
+   "ゆるやか",
+   "平緩的",
+   "ここから先は緩やかな上り坂です。",
+   "從這裡往前是一段平緩的上坡。"
+  ],
+  [
+   "急勾配",
+   "きゅうこうばい",
+   "陡坡、陡峭的坡度",
+   "坂の最後の部分だけが急勾配です。",
+   "只有坡道的最後一段特別陡。"
+  ],
+  [
+   "足元",
+   "あしもと",
+   "腳下、腳邊",
+   "足元に小さな貝殻がたくさん落ちていました。",
+   "腳邊散落著許多小貝殼。"
+  ],
+  [
+   "木道",
+   "もくどう",
+   "木棧道",
+   "砂丘を渡る木道の先に海が広がっています。",
+   "穿越沙丘的木棧道盡頭是一片大海。"
+  ],
+  [
+   "展望台",
+   "てんぼうだい",
+   "觀景台",
+   "展望台から港を出る船が見えます。",
+   "從觀景台可以看到出港的船隻。"
+  ],
+  [
+   "一望",
+   "いちぼう",
+   "一覽無遺",
+   "この丘から湾全体を一望できます。",
+   "從這座小山丘可以一覽整個海灣。"
+  ],
+  [
+   "岬",
+   "みさき",
+   "海岬",
+   "岬の先に白い灯台が立っています。",
+   "海岬盡頭矗立著一座白色燈塔。"
+  ],
+  [
+   "入り江",
+   "いりえ",
+   "小海灣",
+   "小さな入り江に漁船が並んでいました。",
+   "小海灣裡停著一排漁船。"
+  ],
+  [
+   "干潮",
+   "かんちょう",
+   "低潮、退潮時",
+   "干潮の時だけ砂の道が現れます。",
+   "只有在低潮時才會出現一條沙路。"
+  ],
+  [
+   "満潮",
+   "まんちょう",
+   "滿潮、高潮時",
+   "満潮になると、この岩は海に沈みます。",
+   "滿潮時，這塊岩石會沒入海中。"
+  ],
+  [
+   "風よけ",
+   "かざよけ",
+   "擋風物、遮風處",
+   "この石垣がちょうどいい風よけになります。",
+   "這道石牆正好可以擋風。"
+  ],
+  [
+   "突風",
+   "とっぷう",
+   "突如其來的強風",
+   "突風で地図が飛ばされそうになりました。",
+   "地圖差點被一陣強風吹走。"
+  ],
+  [
+   "水平線",
+   "すいへいせん",
+   "海平線",
+   "水平線の向こうに日が沈むまで待ちました。",
+   "我們一直等到太陽沉入海平線的另一端。"
+  ],
+  [
+   "夕暮れ",
+   "ゆうぐれ",
+   "黃昏、傍晚",
+   "夕暮れの港を二人でゆっくり歩きました。",
+   "我們兩人在黃昏的港邊悠閒地散步。"
+  ]
+ ],
+ "audio": true
+}
