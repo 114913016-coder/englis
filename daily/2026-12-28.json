@@ -1,0 +1,268 @@
+{
+ "topic": "旅行寄包裹與追蹤配送進度",
+ "en": [
+  [
+   "parcel",
+   "n. 包裹",
+   "I'd like to send this parcel to Taiwan by air.",
+   "我想用航空郵件把這個包裹寄到台灣。"
+  ],
+  [
+   "postage",
+   "n. 郵資",
+   "Does the price on the website include postage?",
+   "網站上的價格包含郵資嗎？"
+  ],
+  [
+   "expedite",
+   "v. 加快處理或運送",
+   "Is there a way to expedite delivery before the holidays?",
+   "有辦法加快配送，在假期前送達嗎？"
+  ],
+  [
+   "courier",
+   "n. 快遞員",
+   "Can the courier collect the boxes from our hotel?",
+   "快遞員可以到我們飯店來收這些箱子嗎？"
+  ],
+  [
+   "sender",
+   "n. 寄件人",
+   "Where should I write the name of the sender?",
+   "寄件人姓名要寫在哪裡？"
+  ],
+  [
+   "addressee",
+   "n. 收件人",
+   "Does the addressee have to sign in person?",
+   "需要收件人親自簽收嗎？"
+  ],
+  [
+   "postcode",
+   "n. 郵遞區號",
+   "Could you check the postcode before I print the label?",
+   "在我印出寄件標籤前，可以幫我確認郵遞區號嗎？"
+  ],
+  [
+   "legible",
+   "adj. 清晰易讀的",
+   "Is the address still legible after the ink got wet?",
+   "墨水沾水後，地址還看得清楚嗎？"
+  ],
+  [
+   "cardboard",
+   "n. 厚紙板、硬紙板",
+   "Could you put a sheet of cardboard behind the print?",
+   "可以在這張畫作的複製品背後墊一張厚紙板嗎？"
+  ],
+  [
+   "padding",
+   "n. 防撞填充物",
+   "We put extra padding between the two cups.",
+   "我們在兩個杯子之間多放了些防撞填充物。"
+  ],
+  [
+   "seal",
+   "v. 封好、密封",
+   "Should I seal the box now or leave it open for inspection?",
+   "我現在該把箱子封好，還是先開著讓你們檢查？"
+  ],
+  [
+   "weigh",
+   "v. 秤重",
+   "Could you weigh the parcel with the box included?",
+   "可以幫我連箱子一起秤重嗎？"
+  ],
+  [
+   "dimension",
+   "n. 尺寸、長寬高中的一項",
+   "Which dimension should I enter first on this form?",
+   "這張表格要先填哪一項尺寸？"
+  ],
+  [
+   "estimate",
+   "v. 估算",
+   "Can you estimate the shipping cost before I pack everything?",
+   "在我把東西全部裝箱前，可以先估算運費嗎？"
+  ],
+  [
+   "declaration",
+   "n. 申報、申報單",
+   "Do I need a separate customs declaration for each box?",
+   "每個箱子都要各填一張海關申報單嗎？"
+  ],
+  [
+   "tracking",
+   "n. 郵件追蹤",
+   "Does this service include online tracking?",
+   "這項服務包含線上郵件追蹤嗎？"
+  ],
+  [
+   "transit",
+   "n. 運送過程、運輸",
+   "One of the mugs broke in transit.",
+   "其中一個馬克杯在運送途中破了。"
+  ],
+  [
+   "attempt",
+   "n. 嘗試",
+   "I was out when the driver made the first delivery attempt.",
+   "快遞員第一次來送貨時，我剛好不在家。"
+  ],
+  [
+   "redelivery",
+   "n. 重新配送",
+   "Could I arrange redelivery for Saturday afternoon?",
+   "我可以安排週六下午重新配送嗎？"
+  ],
+  [
+   "signature",
+   "n. 簽名、簽收",
+   "Will you need my signature when the package arrives?",
+   "包裹送達時需要我簽收嗎？"
+  ]
+ ],
+ "ja": [
+  [
+   "小包",
+   "こづつみ",
+   "包裹",
+   "この小包を台湾に送りたいのですが。",
+   "我想把這個包裹寄到台灣。"
+  ],
+  [
+   "送料",
+   "そうりょう",
+   "運費",
+   "送料は重さによって変わりますか。",
+   "運費會依重量而變動嗎？"
+  ],
+  [
+   "海外発送",
+   "かいがいはっそう",
+   "海外寄送",
+   "この店は海外発送にも対応していますか。",
+   "這家店也提供海外寄送服務嗎？"
+  ],
+  [
+   "集荷",
+   "しゅうか",
+   "到府收件",
+   "明日の午前中に集荷をお願いできますか。",
+   "可以請你們明天上午來收件嗎？"
+  ],
+  [
+   "差出人",
+   "さしだしにん",
+   "寄件人",
+   "差出人の欄に自分の住所を書きました。",
+   "我在寄件人欄位填了自己的地址。"
+  ],
+  [
+   "宛名",
+   "あてな",
+   "收件人姓名",
+   "宛名は英語で書いてもいいですか。",
+   "收件人姓名可以用英文寫嗎？"
+  ],
+  [
+   "郵便番号",
+   "ゆうびんばんごう",
+   "郵遞區號",
+   "郵便番号を入力すると、住所の一部が表示されます。",
+   "輸入郵遞區號後，系統會顯示部分地址。"
+  ],
+  [
+   "送り状",
+   "おくりじょう",
+   "託運單",
+   "送り状はどこに貼ればいいですか。",
+   "託運單要貼在哪裡？"
+  ],
+  [
+   "段ボール",
+   "だんぼーる",
+   "瓦楞紙板、紙箱",
+   "もう少し小さい段ボールはありますか。",
+   "有再小一點的紙箱嗎？"
+  ],
+  [
+   "緩衝材",
+   "かんしょうざい",
+   "緩衝材料",
+   "箱の隙間に緩衝材を詰めました。",
+   "我在箱子的空隙裡塞了緩衝材料。"
+  ],
+  [
+   "梱包",
+   "こんぽう",
+   "打包、裝箱",
+   "お皿は一枚ずつ丁寧に梱包しました。",
+   "我把盤子一個個仔細包好裝箱。"
+  ],
+  [
+   "重さ",
+   "おもさ",
+   "重量",
+   "箱を含めた重さは二キロです。",
+   "連箱子一起算，重量是兩公斤。"
+  ],
+  [
+   "寸法",
+   "すんぽう",
+   "尺寸",
+   "箱の寸法を測ってから送料を調べました。",
+   "我量好箱子的尺寸後才查運費。"
+  ],
+  [
+   "見積もり",
+   "みつもり",
+   "估價、報價單",
+   "送料の見積もりをメールで送ってください。",
+   "請用電子郵件把運費報價寄給我。"
+  ],
+  [
+   "内容品",
+   "ないようひん",
+   "包裹內的物品",
+   "内容品の名前は具体的に書いてください。",
+   "請具體寫出包裹內的物品名稱。"
+  ],
+  [
+   "追跡番号",
+   "ついせきばんごう",
+   "郵件追蹤號碼",
+   "発送後に追跡番号をお知らせします。",
+   "寄出後會通知您郵件追蹤號碼。"
+  ],
+  [
+   "配達状況",
+   "はいたつじょうきょう",
+   "配送進度",
+   "スマホで配達状況を確認しました。",
+   "我用手機查了配送進度。"
+  ],
+  [
+   "不在票",
+   "ふざいひょう",
+   "未能投遞通知單",
+   "郵便受けに不在票が入っていました。",
+   "信箱裡有一張未能投遞通知單。"
+  ],
+  [
+   "再配達",
+   "さいはいたつ",
+   "重新配送",
+   "再配達の時間帯を選べますか。",
+   "可以選擇重新配送的時段嗎？"
+  ],
+  [
+   "受け取り",
+   "うけとり",
+   "領取、簽收",
+   "窓口での受け取りに必要なものは何ですか。",
+   "到櫃檯領件需要帶什麼？"
+  ]
+ ],
+ "audio": true
+}

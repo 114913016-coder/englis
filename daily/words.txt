@@ -18,3 +18,5 @@
 2026-12-26 ja 最寄り,使用中,容量,一度に,色物,生地,手洗い,染み抜き,洗剤,投入口,柔軟剤,所要時間,すすぎ,脱水,故障,生乾き,糸くず,色落ち,干す,忘れ物
 2026-12-27 en coastline,trailhead,loop,junction,signpost,detour,incline,steep,uneven,boardwalk,overlook,panoramic,headland,cove,tide,recede,sheltered,gust,horizon,dusk
 2026-12-27 ja 海岸線,遊歩道,一周,分かれ道,道しるべ,寄り道,緩やか,急勾配,足元,木道,展望台,一望,岬,入り江,干潮,満潮,風よけ,突風,水平線,夕暮れ
+2026-12-28 en parcel,postage,expedite,courier,sender,addressee,postcode,legible,cardboard,padding,seal,weigh,dimension,estimate,declaration,tracking,transit,attempt,redelivery,signature
+2026-12-28 ja 小包,送料,海外発送,集荷,差出人,宛名,郵便番号,送り状,段ボール,緩衝材,梱包,重さ,寸法,見積もり,内容品,追跡番号,配達状況,不在票,再配達,受け取り
