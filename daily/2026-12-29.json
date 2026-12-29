@@ -1,0 +1,268 @@
+{
+ "topic": "圖書館找書、借閱與續借",
+ "en": [
+  [
+   "branch",
+   "n. 分館",
+   "Can I return these books to a different branch?",
+   "我可以到其他分館還這些書嗎？"
+  ],
+  [
+   "membership",
+   "n. 會員資格",
+   "Does my library membership include access to digital magazines?",
+   "我的圖書館會員資格可以讓我閱讀電子雜誌嗎？"
+  ],
+  [
+   "resident",
+   "n. 居民",
+   "Do I have to be a local resident to get a library card?",
+   "要住在當地才能辦借書證嗎？"
+  ],
+  [
+   "librarian",
+   "n. 圖書館員",
+   "A librarian helped me track down an old map of the harbor.",
+   "一位圖書館員幫我找到了一張港口的老地圖。"
+  ],
+  [
+   "keyword",
+   "n. 關鍵字",
+   "Try a broader keyword if you get too few results.",
+   "如果搜尋結果太少，試試看範圍更廣的關鍵字。"
+  ],
+  [
+   "narrow",
+   "v. 縮小範圍",
+   "How can I narrow my search to books published this year?",
+   "我要怎麼把搜尋範圍縮小到今年出版的書？"
+  ],
+  [
+   "edition",
+   "n. 版本、版次",
+   "Does the latest edition include a map of the new subway line?",
+   "最新版有附新地鐵線的路線圖嗎？"
+  ],
+  [
+   "paperback",
+   "n. 平裝書",
+   "I'd prefer a paperback because it's lighter to carry on the train.",
+   "我比較想借平裝書，搭火車時帶著比較輕便。"
+  ],
+  [
+   "periodical",
+   "n. 期刊",
+   "The library receives a monthly periodical on marine life.",
+   "圖書館每個月都會收到一本介紹海洋生物的期刊。"
+  ],
+  [
+   "issue",
+   "n. 期刊的期、期號",
+   "Could I borrow the previous issue of this magazine?",
+   "我可以借這本雜誌的上一期嗎？"
+  ],
+  [
+   "locate",
+   "v. 找到、確定位置",
+   "Could you help me locate this book on the shelf?",
+   "可以幫我在書架上找這本書嗎？"
+  ],
+  [
+   "aisle",
+   "n. 書架間的走道",
+   "The travel guides are at the far end of this aisle.",
+   "旅遊指南在這條走道的另一頭。"
+  ],
+  [
+   "reference",
+   "n. 參考、查考",
+   "Can I take this reference book home for the weekend?",
+   "這本參考書可以借回家過週末嗎？"
+  ],
+  [
+   "archive",
+   "n. 檔案庫、典藏庫",
+   "I found a photo of our old school in the digital archive.",
+   "我在數位典藏庫裡找到了一張母校的照片。"
+  ],
+  [
+   "request",
+   "v. 申請、請求",
+   "Can I request a book from another library?",
+   "我可以申請從其他圖書館調書嗎？"
+  ],
+  [
+   "notify",
+   "v. 通知",
+   "Will you notify me by email when the book arrives?",
+   "書到了會用電子郵件通知我嗎？"
+  ],
+  [
+   "loan",
+   "n. 借閱、外借",
+   "How long is the loan period for travel guides?",
+   "旅遊指南的借閱期限是多久？"
+  ],
+  [
+   "renew",
+   "v. 續借、延長期限",
+   "Can I renew both books online before I leave town?",
+   "我離開這座城市前，可以在線上續借這兩本書嗎？"
+  ],
+  [
+   "overdue",
+   "adj. 逾期未還的",
+   "I just realized my books are two days overdue.",
+   "我剛發現借的書已經逾期兩天了。"
+  ],
+  [
+   "chute",
+   "n. 投遞滑道、投書口",
+   "Is there a book return chute near the entrance?",
+   "入口附近有還書口嗎？"
+  ]
+ ],
+ "ja": [
+  [
+   "分館",
+   "ぶんかん",
+   "分館",
+   "駅前の分館でも本を返せますか。",
+   "車站前的分館也能還書嗎？"
+  ],
+  [
+   "利用登録",
+   "りようとうろく",
+   "辦理使用登記",
+   "初めてなので、利用登録をしたいのですが。",
+   "我是第一次來，想辦理使用登記。"
+  ],
+  [
+   "本人確認",
+   "ほんにんかくにん",
+   "身分確認",
+   "本人確認にはどんな書類が必要ですか。",
+   "確認身分需要哪些文件？"
+  ],
+  [
+   "司書",
+   "ししょ",
+   "圖書館員",
+   "司書の方に地元の歴史について相談しました。",
+   "我向圖書館員請教了當地歷史方面的問題。"
+  ],
+  [
+   "蔵書検索",
+   "ぞうしょけんさく",
+   "館藏查詢",
+   "蔵書検索で著者の名前を入力しました。",
+   "我在館藏查詢系統輸入了作者的名字。"
+  ],
+  [
+   "絞り込む",
+   "しぼりこむ",
+   "縮小範圍、篩選",
+   "出版年で検索結果を絞り込むことができます。",
+   "可以依出版年份篩選搜尋結果。"
+  ],
+  [
+   "改訂版",
+   "かいていばん",
+   "修訂版",
+   "この旅行ガイドの改訂版はもう出ていますか。",
+   "這本旅遊指南的修訂版已經出版了嗎？"
+  ],
+  [
+   "文庫本",
+   "ぶんこぼん",
+   "文庫本、小開本書籍",
+   "旅行には軽い文庫本を持っていきます。",
+   "旅行時我會帶輕巧的文庫本。"
+  ],
+  [
+   "雑誌コーナー",
+   "ざっしこーなー",
+   "雜誌區",
+   "雑誌コーナーは階段のすぐ横です。",
+   "雜誌區就在樓梯旁邊。"
+  ],
+  [
+   "最新号",
+   "さいしんごう",
+   "最新一期",
+   "最新号は館内でお読みください。",
+   "最新一期請在館內閱讀。"
+  ],
+  [
+   "請求記号",
+   "せいきゅうきごう",
+   "索書號",
+   "本を探す前に請求記号をメモしました。",
+   "找書前，我先記下了索書號。"
+  ],
+  [
+   "書架",
+   "しょか",
+   "書架",
+   "窓際の書架に旅行の本が並んでいます。",
+   "靠窗的書架上排著旅遊書。"
+  ],
+  [
+   "館内閲覧",
+   "かんないえつらん",
+   "館內閱覽",
+   "この地図は館内閲覧のみです。",
+   "這張地圖僅供館內閱覽。"
+  ],
+  [
+   "郷土資料",
+   "きょうどしりょう",
+   "地方文獻、鄉土資料",
+   "郷土資料の中に昔の港の写真がありました。",
+   "地方文獻裡有一張港口的老照片。"
+  ],
+  [
+   "取り寄せる",
+   "とりよせる",
+   "從別處調來",
+   "別の図書館からこの本を取り寄せることはできますか。",
+   "可以從別的圖書館調這本書過來嗎？"
+  ],
+  [
+   "貸出中",
+   "かしだしちゅう",
+   "已借出、外借中",
+   "読みたかった小説は貸出中でした。",
+   "我想看的小說已經借出去了。"
+  ],
+  [
+   "貸出冊数",
+   "かしだしさっすう",
+   "可借閱的冊數",
+   "貸出冊数の上限は何冊ですか。",
+   "最多可以借幾本書？"
+  ],
+  [
+   "返却期限",
+   "へんきゃくきげん",
+   "還書期限",
+   "返却期限をスマホのカレンダーに登録しました。",
+   "我把還書期限記在手機行事曆裡了。"
+  ],
+  [
+   "延滞",
+   "えんたい",
+   "逾期未還",
+   "延滞を防ぐために、前日に通知が届くようにしました。",
+   "為了避免逾期，我設定了還書期限前一天的提醒。"
+  ],
+  [
+   "返却ポスト",
+   "へんきゃくぽすと",
+   "還書箱",
+   "閉館後は入口の返却ポストをご利用ください。",
+   "閉館後請使用入口處的還書箱。"
+  ]
+ ],
+ "audio": true
+}
