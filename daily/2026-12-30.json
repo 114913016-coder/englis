@@ -1,0 +1,268 @@
+{
+ "topic": "年末大掃除與居家收納",
+ "en": [
+  [
+   "declutter",
+   "v. 清理雜物",
+   "Let's declutter the hallway before our guests arrive.",
+   "趁客人還沒到，我們先把走廊的雜物清一清吧。"
+  ],
+  [
+   "clutter",
+   "n. 堆積的雜物",
+   "Most of the clutter on my desk turned out to be old mail.",
+   "我桌上那堆雜物大多是以前的信件。"
+  ],
+  [
+   "tackle",
+   "v. 著手處理",
+   "Which room should we tackle first this weekend?",
+   "這個週末我們先整理哪個房間好呢？"
+  ],
+  [
+   "categorize",
+   "v. 將物品分類",
+   "I find it easier to categorize documents by year than by topic.",
+   "我覺得文件按年份分類比按主題分類容易。"
+  ],
+  [
+   "duplicate",
+   "n. 複本、重複的一份",
+   "This invoice looks like a duplicate of the one we filed yesterday.",
+   "這張發票看起來是我們昨天歸檔的那張發票的複本。"
+  ],
+  [
+   "outdated",
+   "adj. 過時的、不再適用的",
+   "The bus schedule on our fridge is outdated.",
+   "我們冰箱上貼的公車時刻表已經過時了。"
+  ],
+  [
+   "discard",
+   "v. 丟棄",
+   "Can I discard these boxes now that we've unpacked everything?",
+   "東西都拆箱了，現在可以把這些箱子丟掉嗎？"
+  ],
+  [
+   "sentimental",
+   "adj. 具有情感意義的",
+   "This chipped bowl has sentimental value because my grandfather made it.",
+   "這個缺了角的碗是外公做的，對我很有紀念意義。"
+  ],
+  [
+   "reluctant",
+   "adj. 捨不得的、不情願的",
+   "I'm reluctant to part with my first camera.",
+   "我捨不得把自己的第一台相機送走。"
+  ],
+  [
+   "donate",
+   "v. 捐贈",
+   "Where can we donate blankets that are still in good condition?",
+   "我們可以把狀況還很好的毛毯捐到哪裡？"
+  ],
+  [
+   "repurpose",
+   "v. 改作他用",
+   "We could repurpose this old suitcase as a coffee table.",
+   "我們可以把這個舊行李箱改成茶几。"
+  ],
+  [
+   "dismantle",
+   "v. 拆解",
+   "We'll need to dismantle the bookshelf to get it through the door.",
+   "我們得把書架拆開，才搬得出門。"
+  ],
+  [
+   "storage",
+   "n. 收納空間",
+   "The bench by the door has storage under the seat.",
+   "門邊那張長椅的座位底下有收納空間。"
+  ],
+  [
+   "bulky",
+   "adj. 體積大又占空間的",
+   "These winter coats are too bulky for the hallway closet.",
+   "這幾件冬季大衣太占空間，走廊的衣櫃放不下。"
+  ],
+  [
+   "stackable",
+   "adj. 可堆疊的",
+   "We bought stackable bins to make better use of the space under the sink.",
+   "我們買了可堆疊的收納箱，方便善用水槽下方的空間。"
+  ],
+  [
+   "transparent",
+   "adj. 透明的",
+   "A transparent lid lets me see what's inside without opening the box.",
+   "有了透明上蓋，我不用打開箱子就能看見裡面的東西。"
+  ],
+  [
+   "divider",
+   "n. 分隔板",
+   "A simple drawer divider keeps the cables apart.",
+   "一片簡單的抽屜分隔板就能把線材分開。"
+  ],
+  [
+   "designate",
+   "v. 指定、劃定",
+   "Let's designate one shelf for things we need to return.",
+   "我們指定一層架子，專門放要歸還的東西吧。"
+  ],
+  [
+   "rearrange",
+   "v. 重新擺放",
+   "Could we rearrange the furniture to make room for a desk?",
+   "我們可以重新擺放家具，騰出位置放書桌嗎？"
+  ],
+  [
+   "spacious",
+   "adj. 寬敞的",
+   "The room feels more spacious without the extra armchair.",
+   "少了那張多出來的扶手椅，房間感覺更寬敞了。"
+  ]
+ ],
+ "ja": [
+  [
+   "大掃除",
+   "おおそうじ",
+   "大掃除",
+   "今年の大掃除は玄関から始めました。",
+   "今年的大掃除從玄關開始。"
+  ],
+  [
+   "散らかる",
+   "ちらかる",
+   "變得凌亂",
+   "机の上が散らかると、鍵が見つからなくなります。",
+   "桌面一亂，我就找不到鑰匙。"
+  ],
+  [
+   "手分け",
+   "てわけ",
+   "分工",
+   "二人で手分けして台所を掃除しました。",
+   "我們兩人分工打掃廚房。"
+  ],
+  [
+   "仕分け",
+   "しわけ",
+   "分類、分揀",
+   "書類の仕分けに午前中いっぱいかかりました。",
+   "光是分類文件就花了整個上午。"
+  ],
+  [
+   "重複",
+   "ちょうふく",
+   "重複",
+   "重複している写真だけを削除しました。",
+   "我只刪掉了重複的照片。"
+  ],
+  [
+   "期限切れ",
+   "きげんぎれ",
+   "已過期",
+   "引き出しから期限切れのクーポンが出てきました。",
+   "我在抽屜裡翻出了過期的優惠券。"
+  ],
+  [
+   "処分",
+   "しょぶん",
+   "處理掉、丟棄",
+   "壊れた椅子の処分に困っています。",
+   "我正煩惱該怎麼處理壞掉的椅子。"
+  ],
+  [
+   "愛着",
+   "あいちゃく",
+   "眷戀、依戀",
+   "長年使った机には愛着があります。",
+   "我對這張用了多年的書桌很有感情。"
+  ],
+  [
+   "手放す",
+   "てばなす",
+   "割捨、放手讓出",
+   "この本を手放すかどうか、まだ迷っています。",
+   "我還在猶豫要不要把這本書送走。"
+  ],
+  [
+   "寄付",
+   "きふ",
+   "捐贈",
+   "使っていない文房具を子ども食堂に寄付しました。",
+   "我把沒在用的文具捐給了兒童食堂。"
+  ],
+  [
+   "再利用",
+   "さいりよう",
+   "再利用",
+   "空き瓶を花瓶として再利用しています。",
+   "我把空瓶子拿來當花瓶用。"
+  ],
+  [
+   "分解",
+   "ぶんかい",
+   "拆解",
+   "棚を分解する前に写真を撮っておきました。",
+   "拆架子前，我先拍了照片。"
+  ],
+  [
+   "収納",
+   "しゅうのう",
+   "收納",
+   "階段の下を収納スペースにしました。",
+   "我們把樓梯下方改成了收納空間。"
+  ],
+  [
+   "かさばる",
+   "かさばる",
+   "體積大、占空間",
+   "かさばる毛布は圧縮袋に入れました。",
+   "我把占空間的毛毯裝進了壓縮袋。"
+  ],
+  [
+   "積み重ねる",
+   "つみかさねる",
+   "堆疊",
+   "この箱は三段まで積み重ねることができます。",
+   "這種箱子最多可以疊三層。"
+  ],
+  [
+   "中身",
+   "なかみ",
+   "裡面的東西",
+   "中身が見えるケースに電池を入れました。",
+   "我把電池放進了看得見內容物的盒子裡。"
+  ],
+  [
+   "仕切り",
+   "しきり",
+   "隔板、分隔物",
+   "引き出しに仕切りを付けたら、靴下が探しやすくなりました。",
+   "抽屜加了隔板之後，襪子更好找了。"
+  ],
+  [
+   "定位置",
+   "ていいち",
+   "固定位置",
+   "鍵の定位置を玄関の小皿に決めました。",
+   "我決定把玄關的小碟子當作放鑰匙的固定位置。"
+  ],
+  [
+   "模様替え",
+   "もようがえ",
+   "重新布置",
+   "部屋の模様替えをして、机を窓際に移しました。",
+   "我重新布置了房間，把書桌移到窗邊。"
+  ],
+  [
+   "すっきり",
+   "すっきり",
+   "清爽、整潔",
+   "床に物を置かないだけで、部屋がすっきり見えます。",
+   "只要不把東西放在地板上，房間看起來就清爽多了。"
+  ]
+ ],
+ "audio": true
+}
