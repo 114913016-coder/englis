@@ -26,3 +26,5 @@
 2026-12-30 ja 大掃除,散らかる,手分け,仕分け,重複,期限切れ,処分,愛着,手放す,寄付,再利用,分解,収納,かさばる,積み重ねる,中身,仕切り,定位置,模様替え,すっきり
 2026-12-31 en countdown,festivity,waterfront,vantage,unobstructed,pedestrian,closure,congestion,regroup,announcement,lineup,livestream,anticipation,chime,erupt,silhouette,finale,disperse,homeward,memorable
 2026-12-31 ja 大晦日,年越し,川沿い,穴場,見晴らし,歩行者天国,交通規制,混雑,はぐれる,場内放送,出演者,生中継,高まる,除夜の鐘,歓声,夜空,見どころ,人出,臨時便,年明け
+2027-01-01 en resolution,reflect,accomplishment,ambitious,realistic,prioritize,commitment,allocate,routine,consistent,manageable,milestone,monitor,setback,adjust,persevere,motivation,accountable,rewarding,sustain
+2027-01-01 ja 抱負,振り返る,達成感,意欲,現実的,優先順位,決意,確保,日課,習慣づける,無理なく,節目,進み具合,つまずく,見直す,粘り強く,励み,励まし合う,手応え,積み重ね
