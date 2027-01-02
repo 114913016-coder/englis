@@ -1,0 +1,268 @@
+{
+ "topic": "咖啡館點餐、描述風味與選購咖啡豆",
+ "en": [
+  [
+   "roastery",
+   "n. 咖啡烘焙坊",
+   "There's a small coffee roastery behind the station.",
+   "車站後方有一家小型咖啡烘焙坊。"
+  ],
+  [
+   "origin",
+   "n. 產地、來源",
+   "Does the menu list the country of origin for each coffee?",
+   "菜單上有列出每款咖啡的產地國嗎？"
+  ],
+  [
+   "blend",
+   "n. 混合配方、配方咖啡",
+   "What beans do you use in your house blend?",
+   "你們的招牌配方咖啡用了哪些豆子？"
+  ],
+  [
+   "roast",
+   "n. 咖啡豆的烘焙程度",
+   "I'd like to try a lighter roast this time.",
+   "這次我想試試烘焙程度淺一點的咖啡。"
+  ],
+  [
+   "aroma",
+   "n. 香氣",
+   "The aroma of freshly ground coffee filled the room.",
+   "整個房間都飄著現磨咖啡的香氣。"
+  ],
+  [
+   "acidity",
+   "n. 酸度、酸質",
+   "I prefer coffee with mild acidity and a hint of chocolate.",
+   "我偏好酸度溫和、帶點巧克力風味的咖啡。"
+  ],
+  [
+   "bitterness",
+   "n. 苦味",
+   "A splash of milk softens the bitterness of this coffee.",
+   "加一點牛奶就能減輕這款咖啡的苦味。"
+  ],
+  [
+   "mellow",
+   "adj. 溫潤柔和的",
+   "This coffee has a mellow flavor that goes well with toast.",
+   "這款咖啡口感溫潤，和烤吐司很搭。"
+  ],
+  [
+   "aftertaste",
+   "n. 餘味、回甘",
+   "I love the sweet aftertaste of this coffee.",
+   "我很喜歡這款咖啡留在口中的甜味。"
+  ],
+  [
+   "fruity",
+   "adj. 帶有果香的",
+   "Which coffee would you suggest for someone who likes fruity flavors?",
+   "喜歡果香的人，你會建議喝哪款咖啡？"
+  ],
+  [
+   "brew",
+   "v. 沖泡",
+   "How do you brew this coffee at home?",
+   "你在家怎麼沖泡這款咖啡？"
+  ],
+  [
+   "grind",
+   "v. 研磨",
+   "Could you grind these beans for a French press?",
+   "可以幫我把這些豆子磨成適合法式濾壓壺的粗細嗎？"
+  ],
+  [
+   "extraction",
+   "n. 萃取",
+   "How long does the extraction usually take?",
+   "萃取通常需要多久？"
+  ],
+  [
+   "decaf",
+   "n. 低咖啡因咖啡",
+   "Could I have a cup of decaf after dinner?",
+   "晚餐後可以給我一杯低咖啡因咖啡嗎？"
+  ],
+  [
+   "unsweetened",
+   "adj. 未加糖的",
+   "Do you have unsweetened oat milk for my latte?",
+   "我的拿鐵可以用無糖燕麥奶嗎？"
+  ],
+  [
+   "froth",
+   "n. 奶泡、泡沫",
+   "Could you make my latte with a little less froth?",
+   "我的拿鐵可以少一點奶泡嗎？"
+  ],
+  [
+   "lukewarm",
+   "adj. 微溫的、不夠熱的",
+   "My coffee is lukewarm even though I just picked it up.",
+   "我才剛取餐，咖啡卻只有微溫。"
+  ],
+  [
+   "pairing",
+   "n. 餐飲搭配",
+   "The barista suggested a pairing of dark roast coffee and lemon cake.",
+   "咖啡師建議用深焙咖啡搭配檸檬蛋糕。"
+  ],
+  [
+   "takeaway",
+   "adj. 外帶的",
+   "Could I get a takeaway cup for the rest of my coffee?",
+   "可以給我一個外帶杯，讓我把剩下的咖啡帶走嗎？"
+  ],
+  [
+   "airtight",
+   "adj. 密封的、不透氣的",
+   "I keep my coffee beans in an airtight jar.",
+   "我把咖啡豆放在密封罐裡。"
+  ]
+ ],
+ "ja": [
+  [
+   "自家焙煎",
+   "じかばいせん",
+   "店家自行烘焙咖啡豆",
+   "自家焙煎のコーヒーを出す店を探しています。",
+   "我在找供應自家烘焙咖啡的店。"
+  ],
+  [
+   "産地",
+   "さんち",
+   "產地",
+   "産地によって豆の香りはどう違いますか。",
+   "不同產地的咖啡豆，香氣有什麼差別？"
+  ],
+  [
+   "配合",
+   "はいごう",
+   "調配、混合比例",
+   "季節に合わせて豆の配合を変えています。",
+   "我們會隨季節調整咖啡豆的混合比例。"
+  ],
+  [
+   "浅煎り",
+   "あさいり",
+   "淺焙",
+   "浅煎りの豆を少しだけ買ってみました。",
+   "我買了一點淺焙咖啡豆來試試。"
+  ],
+  [
+   "挽きたて",
+   "ひきたて",
+   "剛研磨好的",
+   "挽きたての豆はいい香りがしますね。",
+   "剛磨好的咖啡豆真香啊。"
+  ],
+  [
+   "酸味",
+   "さんみ",
+   "酸味",
+   "酸味が控えめなコーヒーはどれですか。",
+   "哪一款咖啡的酸味比較淡？"
+  ],
+  [
+   "苦味",
+   "にがみ",
+   "苦味",
+   "このコーヒーは苦味が強いので、ミルクを入れました。",
+   "這杯咖啡苦味很重，所以我加了牛奶。"
+  ],
+  [
+   "まろやか",
+   "まろやか",
+   "圓潤柔和的",
+   "豆乳を加えると、味がまろやかになります。",
+   "加了豆漿，味道就會變得更柔和。"
+  ],
+  [
+   "後味",
+   "あとあじ",
+   "餘味",
+   "後味がすっきりしていて、飲みやすいです。",
+   "餘味清爽，很順口。"
+  ],
+  [
+   "風味",
+   "ふうみ",
+   "風味",
+   "冷めると、桃のような風味が感じられます。",
+   "放涼後，可以品嚐到類似水蜜桃的風味。"
+  ],
+  [
+   "淹れる",
+   "いれる",
+   "沖泡茶或咖啡",
+   "自分でコーヒーを淹れる時間が好きです。",
+   "我喜歡自己沖咖啡的時光。"
+  ],
+  [
+   "粗挽き",
+   "あらびき",
+   "粗磨",
+   "この豆は粗挽きでお願いします。",
+   "這款豆子請幫我粗磨。"
+  ],
+  [
+   "抽出",
+   "ちゅうしゅつ",
+   "萃取",
+   "お湯の温度を変えて、抽出の違いを比べました。",
+   "我們改變熱水溫度，比較萃取效果的差異。"
+  ],
+  [
+   "カフェインレス",
+   "かふぇいんれす",
+   "低咖啡因的",
+   "このラテはカフェインレスにできますか。",
+   "這杯拿鐵可以改做低咖啡因的嗎？"
+  ],
+  [
+   "無糖",
+   "むとう",
+   "無糖",
+   "アイスコーヒーは無糖でお願いします。",
+   "冰咖啡請給我無糖的。"
+  ],
+  [
+   "泡立てる",
+   "あわだてる",
+   "打出泡沫",
+   "牛乳を泡立てる音がカウンターから聞こえます。",
+   "從吧檯那頭傳來打奶泡的聲音。"
+  ],
+  [
+   "ぬるめ",
+   "ぬるめ",
+   "溫度稍低、不太燙",
+   "子どものココアはぬるめにしてください。",
+   "小朋友的可可請做溫一點，不要太燙。"
+  ],
+  [
+   "相性",
+   "あいしょう",
+   "搭配的契合度",
+   "このチーズケーキは深煎りのコーヒーと相性がいいです。",
+   "這款起司蛋糕和深焙咖啡很搭。"
+  ],
+  [
+   "店内",
+   "てんない",
+   "店內、內用",
+   "ケーキだけ店内で食べてもいいですか。",
+   "可以只有蛋糕在店內吃嗎？"
+  ],
+  [
+   "密閉容器",
+   "みっぺいようき",
+   "密封容器",
+   "袋を開けたら、豆を密閉容器に移します。",
+   "袋子一打開，我就把咖啡豆倒進密封罐裡。"
+  ]
+ ],
+ "audio": true
+}

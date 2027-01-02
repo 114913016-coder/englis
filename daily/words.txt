@@ -28,3 +28,5 @@
 2026-12-31 ja 大晦日,年越し,川沿い,穴場,見晴らし,歩行者天国,交通規制,混雑,はぐれる,場内放送,出演者,生中継,高まる,除夜の鐘,歓声,夜空,見どころ,人出,臨時便,年明け
 2027-01-01 en resolution,reflect,accomplishment,ambitious,realistic,prioritize,commitment,allocate,routine,consistent,manageable,milestone,monitor,setback,adjust,persevere,motivation,accountable,rewarding,sustain
 2027-01-01 ja 抱負,振り返る,達成感,意欲,現実的,優先順位,決意,確保,日課,習慣づける,無理なく,節目,進み具合,つまずく,見直す,粘り強く,励み,励まし合う,手応え,積み重ね
+2027-01-02 en roastery,origin,blend,roast,aroma,acidity,bitterness,mellow,aftertaste,fruity,brew,grind,extraction,decaf,unsweetened,froth,lukewarm,pairing,takeaway,airtight
+2027-01-02 ja 自家焙煎,産地,配合,浅煎り,挽きたて,酸味,苦味,まろやか,後味,風味,淹れる,粗挽き,抽出,カフェインレス,無糖,泡立てる,ぬるめ,相性,店内,密閉容器
